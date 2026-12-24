@@ -1,0 +1,33 @@
+{
+  "parameters": {
+    "male_crest_diameter_mm": 36,
+    "male_root_radius_mm": 17.2,
+    "male_bore_diameter_mm": 26,
+    "pitch_mm": 2.4,
+    "lead_mm": 2.4,
+    "radial_clearance_mm": 0.3,
+    "female_phase_deg": 0,
+    "male_thread_height_mm": 4.8,
+    "female_thread_depth_mm": 5.2
+  },
+  "mesh": {
+    "name": "roo_t36_female_r01",
+    "components": 1,
+    "solid_volume_mm3": 5365.1,
+    "bounds_mm": [
+      46.0,
+      46.0,
+      8.0
+    ],
+    "bottom_z_mm": 0.0
+  },
+  "stl": {
+    "triangles": 48128,
+    "bounds_mm": [
+      46.0,
+      46.0,
+      8.0
+    ],
+    "signed_volume_mm3": 5365.1
+  }
+}

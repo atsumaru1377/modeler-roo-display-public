@@ -1,0 +1,19 @@
+{
+  "motion": {
+    "method": "Triangle BVH of actual generated meshes, not strength or printed fit",
+    "insertion_clear": true,
+    "seated_clear": true,
+    "insertion_pose_count": 24,
+    "seated_probe_gap_mm": 0.01,
+    "shoulder_gap_mm": 0,
+    "shoulder_contact": "male z=3 / female lower z=0 at world z=3",
+    "axis": "+Z",
+    "female_rotation_from_gap_rad": "2*pi*gap/2.4",
+    "tightening": "clockwise from above as gap falls from 4.8 to 0",
+    "measured_seated_mesh_radial_gap_mm": 0.28966,
+    "measured_mesh_equation_max_error_mm": 0.0279,
+    "row_interpolation_tolerance_mm": 0.031,
+    "circumferential_segments": 256,
+    "axial_step_max_mm": 0.06
+  }
+}

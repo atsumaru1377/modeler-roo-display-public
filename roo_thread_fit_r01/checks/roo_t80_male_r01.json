@@ -1,0 +1,33 @@
+{
+  "parameters": {
+    "male_crest_diameter_mm": 80,
+    "male_root_radius_mm": 39.2,
+    "male_bore_diameter_mm": 70,
+    "pitch_mm": 2.4,
+    "lead_mm": 2.4,
+    "radial_clearance_mm": 0.3,
+    "female_phase_deg": 0,
+    "male_thread_height_mm": 4.8,
+    "female_thread_depth_mm": 5.2
+  },
+  "mesh": {
+    "name": "roo_t80_male_r01",
+    "components": 1,
+    "solid_volume_mm3": 10939.71,
+    "bounds_mm": [
+      86.0,
+      86.0,
+      7.8
+    ],
+    "bottom_z_mm": 0.0
+  },
+  "stl": {
+    "triangles": 45568,
+    "bounds_mm": [
+      86.0,
+      86.0,
+      7.8
+    ],
+    "signed_volume_mm3": 10939.71
+  }
+}
