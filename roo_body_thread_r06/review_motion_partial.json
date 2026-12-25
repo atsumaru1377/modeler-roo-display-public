@@ -1,0 +1,176 @@
+{
+  "04_to_06": {
+    "condition": "fixed relative Z rotation; parallel axes except tilt probes; 0.01 mm shoulder gap for lateral/tilt",
+    "axial_overlap_triangles": {
+      "0.01": 0,
+      "0.29": 0,
+      "0.31": 4887,
+      "0.5": 5135
+    },
+    "lateral_all_azimuths": {
+      "0.29": {
+        "sample_count": 24,
+        "min_overlap_triangles": 460,
+        "max_overlap_triangles": 623
+      },
+      "0.31": {
+        "sample_count": 24,
+        "min_overlap_triangles": 1547,
+        "max_overlap_triangles": 1958
+      }
+    },
+    "tilt_coupled": {
+      "0.1": {
+        "sample_count": 24,
+        "min_overlap_triangles": 656,
+        "max_overlap_triangles": 717
+      },
+      "0.3": {
+        "sample_count": 24,
+        "min_overlap_triangles": 758,
+        "max_overlap_triangles": 788
+      },
+      "0.5": {
+        "sample_count": 24,
+        "min_overlap_triangles": 777,
+        "max_overlap_triangles": 809
+      }
+    },
+    "bound_status": "not_established_by_finite_samples"
+  },
+  "06_to_04": {
+    "condition": "fixed relative Z rotation; parallel axes except tilt probes; 0.01 mm shoulder gap for lateral/tilt",
+    "axial_overlap_triangles": {
+      "0.01": 0,
+      "0.29": 0,
+      "0.31": 4681,
+      "0.5": 4978
+    },
+    "lateral_all_azimuths": {
+      "0.29": {
+        "sample_count": 24,
+        "min_overlap_triangles": 466,
+        "max_overlap_triangles": 679
+      },
+      "0.31": {
+        "sample_count": 24,
+        "min_overlap_triangles": 1537,
+        "max_overlap_triangles": 1957
+      }
+    },
+    "tilt_coupled": {
+      "0.1": {
+        "sample_count": 24,
+        "min_overlap_triangles": 661,
+        "max_overlap_triangles": 735
+      },
+      "0.3": {
+        "sample_count": 24,
+        "min_overlap_triangles": 742,
+        "max_overlap_triangles": 879
+      },
+      "0.5": {
+        "sample_count": 24,
+        "min_overlap_triangles": 768,
+        "max_overlap_triangles": 900
+      }
+    },
+    "bound_status": "not_established_by_finite_samples"
+  },
+  "04_to_07": {
+    "condition": "fixed relative Z rotation; parallel axes except tilt probes; 0.01 mm shoulder gap for lateral/tilt",
+    "axial_overlap_triangles": {
+      "0.01": 0,
+      "0.29": 0,
+      "0.31": 5355,
+      "0.5": 5453
+    },
+    "lateral_all_azimuths": {
+      "0.29": {
+        "sample_count": 24,
+        "min_overlap_triangles": 464,
+        "max_overlap_triangles": 614
+      },
+      "0.31": {
+        "sample_count": 24,
+        "min_overlap_triangles": 1553,
+        "max_overlap_triangles": 1986
+      }
+    },
+    "tilt_coupled": {
+      "0.1": {
+        "sample_count": 24,
+        "min_overlap_triangles": 655,
+        "max_overlap_triangles": 714
+      },
+      "0.3": {
+        "sample_count": 24,
+        "min_overlap_triangles": 758,
+        "max_overlap_triangles": 786
+      },
+      "0.5": {
+        "sample_count": 24,
+        "min_overlap_triangles": 778,
+        "max_overlap_triangles": 810
+      }
+    },
+    "bound_status": "not_established_by_finite_samples"
+  },
+  "03_to_02": {
+    "condition": "fixed relative Z rotation; parallel axes except tilt probes; 0.01 mm shoulder gap for lateral/tilt",
+    "axial_overlap_triangles": {
+      "0.01": 0,
+      "0.29": 0,
+      "0.31": 3175,
+      "0.5": 3330
+    },
+    "lateral_all_azimuths": {
+      "0.29": {
+        "sample_count": 24,
+        "min_overlap_triangles": 57,
+        "max_overlap_triangles": 159
+      },
+      "0.31": {
+        "sample_count": 24,
+        "min_overlap_triangles": 561,
+        "max_overlap_triangles": 792
+      }
+    },
+    "tilt_coupled": {
+      "0.1": {
+        "sample_count": 24,
+        "min_overlap_triangles": 755,
+        "max_overlap_triangles": 881
+      },
+      "0.3": {
+        "sample_count": 24,
+        "min_overlap_triangles": 794,
+        "max_overlap_triangles": 918
+      },
+      "0.5": {
+        "sample_count": 24,
+        "min_overlap_triangles": 1497,
+        "max_overlap_triangles": 2292
+      }
+    },
+    "bound_status": "not_established_by_finite_samples"
+  },
+  "rotation": {
+    "standard_2": {
+      "sample_count_per_level": 360,
+      "maximum_triangle_crossings": 601,
+      "first_crossing_deg": 0,
+      "zero_degrees": 0,
+      "level_translation_mm": 220,
+      "continuous_basis": "not established from finite angles"
+    },
+    "extended_3": {
+      "sample_count_per_level": 360,
+      "maximum_triangle_crossings": 0,
+      "first_crossing_deg": null,
+      "zero_degrees": 360,
+      "level_translation_mm": 220,
+      "continuous_basis": "not established from finite angles"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "non_thread_paths": {
+    "foot": {
+      "sample_count": 188,
+      "maximum_intersection_mm3": 0.0,
+      "step_at_most_mm": 0.25,
+      "continuous_basis": "undetermined between finite positions",
+      "route_x_z_mm": [
+        [
+          -16,
+          29
+        ],
+        [
+          -16,
+          12
+        ],
+        [
+          -16,
+          2.1
+        ],
+        [
+          -13,
+          2.1
+        ],
+        [
+          -8,
+          2.1
+        ],
+        [
+          -3,
+          2.1
+        ],
+        [
+          0,
+          2.1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "seat": {
+      "sample_count": 73,
+      "maximum_intersection_mm3": 0.0,
+      "step_at_most_mm": 0.25,
+      "continuous_basis": "undetermined between finite positions",
+      "bottom_z_range_mm": [
+        53.8,
+        71.8
+      ]
+    },
+    "rotor_guide": {
+      "sample_count": 161,
+      "maximum_intersection_mm3": 0.0,
+      "step_at_most_mm": 0.25,
+      "continuous_basis": "undetermined between finite positions",
+      "rotor_bottom_z_range_mm": [
+        43.8,
+        83.8
+      ]
+    },
+    "retainer": {
+      "sample_count": 72,
+      "maximum_intersection_mm3": 0.0,
+      "continuous_basis": "undetermined between finite angles; thread route separate",
+      "angle_step_deg": 5
+    }
+  },
+  "standard_2": {
+    "1": {
+      "angle_samples": 72,
+      "angle_step_deg": 5,
+      "pair_checks": 4608,
+      "maximum_intersection_mm3": 0.0,
+      "continuous_basis": "not established by finite angles"
+    },
+    "2": {
+      "angle_samples": 72,
+      "angle_step_deg": 5,
+      "pair_checks": 1728,
+      "maximum_intersection_mm3": 0.0,
+      "continuous_basis": "not established by finite angles"
+    }
+  },
+  "extended_3": {
+    "1": {
+      "angle_samples": 72,
+      "angle_step_deg": 5,
+      "pair_checks": 4608,
+      "maximum_intersection_mm3": 0.0,
+      "continuous_basis": "not established by finite angles"
+    },
+    "2": {
+      "angle_samples": 72,
+      "angle_step_deg": 5,
+      "pair_checks": 1152,
+      "maximum_intersection_mm3": 0.0,
+      "continuous_basis": "not established by finite angles"
+    },
+    "3": {
+      "angle_samples": 72,
+      "angle_step_deg": 5,
+      "pair_checks": 1728,
+      "maximum_intersection_mm3": 0.0,
+      "continuous_basis": "not established by finite angles"
+    }
+  }
+}

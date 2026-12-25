@@ -1,0 +1,56 @@
+{
+  "fixed_to_mast": {
+    "seated_0p01_overlap_triangles": 0
+  },
+  "mast_to_fixed": {
+    "seated_0p01_overlap_triangles": 0
+  },
+  "fixed_to_lid": {
+    "seated_0p01_overlap_triangles": 0
+  },
+  "hub_to_core": {
+    "seated_0p01_overlap_triangles": 0
+  },
+  "compatibility": {
+    "r06_fixed_male_to_r01_t36_female": {
+      "seated_0p01_overlap_triangles": 2235,
+      "motion_24_max_overlap_triangles": 2145
+    },
+    "r06_mast_male_to_r01_t36_female": {
+      "seated_0p01_overlap_triangles": 2157,
+      "motion_24_max_overlap_triangles": 2142
+    },
+    "r06_hub_male_to_r01_t80_female": {
+      "seated_0p01_overlap_triangles": 0,
+      "motion_24_max_overlap_triangles": 0
+    },
+    "r01_t36_male_to_r06_fixed_female": {
+      "seated_0p01_overlap_triangles": 0,
+      "motion_24_max_overlap_triangles": 0
+    },
+    "r01_t36_male_to_r06_mast_female": {
+      "seated_0p01_overlap_triangles": 0,
+      "motion_24_max_overlap_triangles": 0
+    },
+    "r01_t36_male_to_r06_lid_female": {
+      "seated_0p01_overlap_triangles": 0,
+      "motion_24_max_overlap_triangles": 0
+    },
+    "r01_t80_male_to_r06_core_female": {
+      "seated_0p01_overlap_triangles": 0,
+      "motion_24_max_overlap_triangles": 0
+    },
+    "r06_t36_male_to_r05_female": {
+      "seated_0p01_overlap_triangles": 3299
+    },
+    "r05_t36_male_to_r06_female": {
+      "seated_0p01_overlap_triangles": 3012
+    },
+    "r06_t80_male_to_r05_female": {
+      "seated_0p01_overlap_triangles": 2818
+    },
+    "r05_t80_male_to_r06_female": {
+      "seated_0p01_overlap_triangles": 4252
+    }
+  }
+}

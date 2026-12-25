@@ -1,0 +1,22 @@
+{
+  "minimum_mm": 32.95,
+  "location_mm": [
+    18.1,
+    0.0,
+    19.0
+  ],
+  "direction": [
+    1.0,
+    0.0,
+    0
+  ],
+  "opposing_location_mm": [
+    51.05,
+    0.0,
+    19.0
+  ],
+  "sample_count": 2304,
+  "method": "opposing_triangle_distance",
+  "precision_mm": 0.2,
+  "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+}

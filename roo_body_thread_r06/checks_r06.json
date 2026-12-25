@@ -1,0 +1,604 @@
+{
+  "inputs": {
+    "out": "roo_body_thread_r06",
+    "gap": "2",
+    "guide": "0.5",
+    "pitch": "220",
+    "fit": "0.3",
+    "views": "False",
+    "beauty": "False"
+  },
+  "parts": {
+    "tile": {
+      "name": "01_tile_r06_AF201p6_key68",
+      "components": 1,
+      "solid_volume_mm3": 591311.98,
+      "bounds_mm": [
+        236.4,
+        232.788,
+        16.0
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 92,
+        "bounds_mm": [
+          236.4,
+          232.788,
+          16.0
+        ],
+        "signed_volume_mm3": 591311.98
+      },
+      "qty": 12,
+      "add_one": 6
+    },
+    "core": {
+      "name": "02_lock_r06_D198_P24_c030",
+      "components": 1,
+      "solid_volume_mm3": 258344.66,
+      "bounds_mm": [
+        198.0,
+        198.0,
+        10.0
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 13024,
+        "bounds_mm": [
+          198.0,
+          198.0,
+          10.0
+        ],
+        "signed_volume_mm3": 258344.66
+      },
+      "qty": 2,
+      "add_one": 1
+    },
+    "hub": {
+      "name": "03_rotor_r06_D240_P24_fit030",
+      "components": 1,
+      "solid_volume_mm3": 819657.29,
+      "bounds_mm": [
+        240.0,
+        240.0,
+        31.0
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 12674,
+        "bounds_mm": [
+          240.0,
+          240.0,
+          31.0
+        ],
+        "signed_volume_mm3": 819657.29
+      },
+      "qty": 2,
+      "add_one": 1
+    },
+    "foot": {
+      "name": "05_foot_r06_L205_key16",
+      "components": 1,
+      "solid_volume_mm3": 124570.54,
+      "bounds_mm": [
+        205.0,
+        46.0,
+        28.6
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 2124,
+        "bounds_mm": [
+          205.0,
+          46.0,
+          28.6
+        ],
+        "signed_volume_mm3": 124570.54
+      },
+      "qty": 6,
+      "add_one": 0
+    },
+    "fixed": {
+      "name": "04_base_r06_D224_P24_c030",
+      "components": 1,
+      "solid_volume_mm3": 384469.09,
+      "bounds_mm": [
+        224.0,
+        224.0,
+        79.2
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 64594,
+        "bounds_mm": [
+          224.0,
+          224.0,
+          79.2
+        ],
+        "signed_volume_mm3": 384469.09
+      },
+      "qty": 2,
+      "add_one": 1
+    },
+    "mast": {
+      "name": "06_mast_r06_H148_P24_c030",
+      "components": 1,
+      "solid_volume_mm3": 230546.23,
+      "bounds_mm": [
+        104.0,
+        104.0,
+        155.2
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 53926,
+        "bounds_mm": [
+          104.0,
+          104.0,
+          155.2
+        ],
+        "signed_volume_mm3": 230546.23
+      },
+      "qty": 1,
+      "add_one": 1
+    },
+    "lid": {
+      "name": "07_cap_r06_D104_P24_c030",
+      "components": 1,
+      "solid_volume_mm3": 158681.32,
+      "bounds_mm": [
+        104.0,
+        104.0,
+        26.0
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 27208,
+        "bounds_mm": [
+          104.0,
+          104.0,
+          26.0
+        ],
+        "signed_volume_mm3": 158681.32
+      },
+      "qty": 1,
+      "add_one": 0
+    },
+    "shim": {
+      "name": "08_OPT_shim_r06_OD11_ID8p4_h1p8",
+      "components": 1,
+      "solid_volume_mm3": 71.28,
+      "bounds_mm": [
+        11.0,
+        11.0,
+        1.8
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 1024,
+        "bounds_mm": [
+          11.0,
+          11.0,
+          1.8
+        ],
+        "signed_volume_mm3": 71.28
+      },
+      "qty": 0,
+      "add_one": 0,
+      "optional_per_level": 6
+    },
+    "test": {
+      "name": "T1_roller_r06_pin84",
+      "components": 1,
+      "solid_volume_mm3": 19263.12,
+      "bounds_mm": [
+        46.0,
+        30.0,
+        26.0
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 76,
+        "bounds_mm": [
+          46.0,
+          30.0,
+          26.0
+        ],
+        "signed_volume_mm3": 19263.12
+      },
+      "qty": 0,
+      "add_one": 0
+    },
+    "key": {
+      "name": "T3_tab_r06_w62",
+      "components": 1,
+      "solid_volume_mm3": 32048.0,
+      "bounds_mm": [
+        40.0,
+        62.0,
+        16.0
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 36,
+        "bounds_mm": [
+          40.0,
+          62.0,
+          16.0
+        ],
+        "signed_volume_mm3": 32048.0
+      },
+      "qty": 0,
+      "add_one": 0
+    },
+    "fit0": {
+      "name": "T4_1_r06_c020",
+      "components": 1,
+      "solid_volume_mm3": 35841.41,
+      "bounds_mm": [
+        40.0,
+        78.0,
+        20.2
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 148,
+        "bounds_mm": [
+          40.0,
+          78.0,
+          20.2
+        ],
+        "signed_volume_mm3": 35841.41
+      },
+      "qty": 0,
+      "add_one": 0
+    },
+    "fit1": {
+      "name": "T4_2_r06_c030",
+      "components": 1,
+      "solid_volume_mm3": 35619.49,
+      "bounds_mm": [
+        40.0,
+        78.0,
+        20.2
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 244,
+        "bounds_mm": [
+          40.0,
+          78.0,
+          20.2
+        ],
+        "signed_volume_mm3": 35619.49
+      },
+      "qty": 0,
+      "add_one": 0
+    },
+    "fit2": {
+      "name": "T4_3_r06_c040",
+      "components": 1,
+      "solid_volume_mm3": 35396.9,
+      "bounds_mm": [
+        40.0,
+        78.0,
+        20.2
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 340,
+        "bounds_mm": [
+          40.0,
+          78.0,
+          20.2
+        ],
+        "signed_volume_mm3": 35396.9
+      },
+      "qty": 0,
+      "add_one": 0
+    },
+    "male36": {
+      "name": "T36_male_r06_D36_P24",
+      "components": 1,
+      "solid_volume_mm3": 5699.24,
+      "bounds_mm": [
+        42.0,
+        42.0,
+        10.2
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 26454,
+        "bounds_mm": [
+          42.0,
+          42.0,
+          10.2
+        ],
+        "signed_volume_mm3": 5699.24
+      },
+      "qty": 0,
+      "add_one": 0
+    },
+    "nut36": {
+      "name": "T36_ring_r06_D36_P24_c030",
+      "components": 1,
+      "solid_volume_mm3": 5208.41,
+      "bounds_mm": [
+        46.0,
+        46.0,
+        8.0
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 27726,
+        "bounds_mm": [
+          46.0,
+          46.0,
+          8.0
+        ],
+        "signed_volume_mm3": 5208.41
+      },
+      "qty": 0,
+      "add_one": 0
+    },
+    "male80": {
+      "name": "T80_male_r06_D80_P24",
+      "components": 1,
+      "solid_volume_mm3": 10944.08,
+      "bounds_mm": [
+        86.0,
+        86.0,
+        7.8
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 12538,
+        "bounds_mm": [
+          86.0,
+          86.0,
+          7.8
+        ],
+        "signed_volume_mm3": 10944.08
+      },
+      "qty": 0,
+      "add_one": 0
+    },
+    "nut80": {
+      "name": "T80_ring_r06_D80_P24_c030",
+      "components": 1,
+      "solid_volume_mm3": 11159.12,
+      "bounds_mm": [
+        90.0,
+        90.0,
+        8.0
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 13490,
+        "bounds_mm": [
+          90.0,
+          90.0,
+          8.0
+        ],
+        "signed_volume_mm3": 11159.12
+      },
+      "qty": 0,
+      "add_one": 0
+    },
+    "fkey": {
+      "name": "T5_foot_r06_key16",
+      "components": 1,
+      "solid_volume_mm3": 40218.34,
+      "bounds_mm": [
+        63.0,
+        46.0,
+        28.6
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 2030,
+        "bounds_mm": [
+          63.0,
+          46.0,
+          28.6
+        ],
+        "signed_volume_mm3": 40218.34
+      },
+      "qty": 0,
+      "add_one": 0
+    },
+    "fslot": {
+      "name": "T6_base_r06_key16",
+      "components": 1,
+      "solid_volume_mm3": 21992.98,
+      "bounds_mm": [
+        84.963,
+        76.766,
+        8.0
+      ],
+      "bottom_z_mm": 0.0,
+      "stl": {
+        "triangles": 1506,
+        "bounds_mm": [
+          84.963,
+          76.766,
+          8.0
+        ],
+        "signed_volume_mm3": 21992.98
+      },
+      "qty": 0,
+      "add_one": 0
+    }
+  },
+  "intersection_mm3": {
+    "lid": 0.0,
+    "lower_thread": 0.0,
+    "upper_thread": 0.0,
+    "foot0": 0.0,
+    "foot1": 0.0,
+    "foot2": 0.0,
+    "foot3": 0.0,
+    "foot4": 0.0,
+    "foot5": 0.0,
+    "foot6": 0.0,
+    "foot7": 0.0,
+    "slideadjacent": 0.0,
+    "slidecover": 0.0,
+    "slideguide": 0.0,
+    "rolladjacent": 0.0,
+    "rollcover": 0.0,
+    "rollguide": 0.0,
+    "rollroller0": 0.0,
+    "rollroller120": 0.0,
+    "rollroller240": 0.0,
+    "coupon0": 0.0,
+    "coupon1": 0.0,
+    "coupon2": 0.0,
+    "thread36": 0.0,
+    "thread80": 0.0,
+    "post_45": 0.0,
+    "cover_45": 0.0,
+    "post_120": 0.0,
+    "cover_120": 0.0,
+    "post_270": 0.0,
+    "cover_270": 0.0,
+    "post_540": 0.0,
+    "cover_540": 0.0,
+    "post_900": 0.0,
+    "post_1350": 0.0
+  },
+  "geometric_mm": {
+    "turn_radius": 309.91327819246465,
+    "slide_levels": [
+      69.8,
+      289.8,
+      509.8
+    ],
+    "bearing_levels": [
+      71,
+      291,
+      511
+    ],
+    "glide_to_bearing_z": 1.2,
+    "glide_contact_radius": 63,
+    "contact_path_margin": 48.5,
+    "plush_to_hex_side": 3.348094716167097,
+    "min_upper_clearance": 22.80000000000001,
+    "plush_to_next_rotor": 17.599999999999994,
+    "guide_radial": 0.5,
+    "flange_z_slide": 5,
+    "flange_z_roll": 3.8,
+    "retainer_clearance": 0.2,
+    "thread_radial": 0.3,
+    "foot_pin_radial": 0.4,
+    "seat_to_saddle_z": 4.799999999999997,
+    "pin_end_total": 0.8,
+    "shim_play": 0.4
+  },
+  "thread": {
+    "pitch_mm": 2.4,
+    "depth_mm": 0.8,
+    "crest_mm": 0.4,
+    "clearance_mm": 0.3,
+    "phase_deg": 0,
+    "T36": {
+      "male_mm": 7.2,
+      "female_mm": 7.6,
+      "tip_relief_mm": 0.4,
+      "radial_gap_min_mm": 0.3,
+      "seated_clear": true,
+      "insertion_clear": true,
+      "sampled_pose_count": 121,
+      "max_sample_intersection_mm3": 0.0
+    },
+    "T80": {
+      "male_mm": 4.8,
+      "female_mm": 5.2,
+      "tip_relief_mm": 0.4,
+      "radial_gap_min_mm": 0.3,
+      "seated_clear": true,
+      "insertion_clear": true,
+      "sampled_pose_count": 80,
+      "max_sample_intersection_mm3": 0.0
+    }
+  },
+  "assembly": {
+    "standard_count": 26,
+    "extension_count": 10,
+    "pitch_mm": 220,
+    "seat_levels_mm": [
+      69.8,
+      289.8,
+      509.8
+    ],
+    "retainer_clearance_mm": 0.2,
+    "independent_rotation": true,
+    "intersections_mm3": {
+      "lid": 0.0,
+      "lower_thread": 0.0,
+      "upper_thread": 0.0,
+      "foot0": 0.0,
+      "foot1": 0.0,
+      "foot2": 0.0,
+      "foot3": 0.0,
+      "foot4": 0.0,
+      "foot5": 0.0,
+      "foot6": 0.0,
+      "foot7": 0.0,
+      "slideadjacent": 0.0,
+      "slidecover": 0.0,
+      "slideguide": 0.0,
+      "rolladjacent": 0.0,
+      "rollcover": 0.0,
+      "rollguide": 0.0,
+      "rollroller0": 0.0,
+      "rollroller120": 0.0,
+      "rollroller240": 0.0,
+      "coupon0": 0.0,
+      "coupon1": 0.0,
+      "coupon2": 0.0,
+      "thread36": 0.0,
+      "thread80": 0.0,
+      "post_45": 0.0,
+      "cover_45": 0.0,
+      "post_120": 0.0,
+      "cover_120": 0.0,
+      "post_270": 0.0,
+      "cover_270": 0.0,
+      "post_540": 0.0,
+      "cover_540": 0.0,
+      "post_900": 0.0,
+      "post_1350": 0.0
+    },
+    "locked_probes": {
+      "T36": {
+        "axial_lift_mm3": {
+          "0.29": 0.0,
+          "0.31": 1.160302,
+          "0.35": 6.086846
+        },
+        "lateral_offset_mm3": {
+          "0.29": 0.000739,
+          "0.31": 0.467583,
+          "0.35": 3.685234
+        },
+        "method": "Full mesh Boolean volume at fixed phase; discrete brackets, not exact threshold"
+      },
+      "T80": {
+        "axial_lift_mm3": {
+          "0.29": 0.0,
+          "0.31": 1.431759,
+          "0.35": 7.515436
+        },
+        "lateral_offset_mm3": {
+          "0.29": 4.9e-05,
+          "0.31": 0.625163,
+          "0.35": 4.787635
+        },
+        "method": "Full mesh Boolean volume at fixed phase; discrete brackets, not exact threshold"
+      }
+    },
+    "locked_axial_play": "Nominal rigid-profile limit 0.30 mm from slope=1 and radial gap=0.30; verify interval and body contacts",
+    "locked_lateral_play": "Local center shift <= 0.30 mm from radial gap; tilted far-end shift requires separate evaluation",
+    "free_unscrewing": "Turning upper part while axially lifting is an intentional thread motion, not seated backlash"
+  }
+}

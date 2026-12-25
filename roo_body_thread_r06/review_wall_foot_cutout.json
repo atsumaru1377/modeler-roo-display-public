@@ -1,0 +1,26 @@
+{
+  "minimum_mm": 5.75802,
+  "location_mm": [
+    0.34337,
+    -106.23876,
+    6.38902
+  ],
+  "opposing_location_mm": [
+    0.39362,
+    -111.99657,
+    6.38902
+  ],
+  "direction": [
+    0.008727,
+    -0.999962,
+    0.0
+  ],
+  "sample_count": 40502,
+  "face_counts": [
+    4131,
+    720
+  ],
+  "method": "opposing_triangle_distance",
+  "precision_mm": 0.0001,
+  "domain": "04 foot keyhole wall r40..110, z1..7 versus disk rim r111.8..112.2; all six sectors; no shared edge"
+}

@@ -1,0 +1,274 @@
+{
+  "04_to_06": {
+    "condition": "fixed relative Z phase; rigid STL-derived solids; upper shoulder gap 0.01 mm for lateral/tilt",
+    "axial": {
+      "0.01": 0.0,
+      "0.29": 0.0,
+      "0.31": 1.160302,
+      "0.5": 24.210845
+    },
+    "lateral_all_azimuths": {
+      "0.1": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0
+      },
+      "0.2": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0
+      },
+      "0.29": {
+        "angles": 24,
+        "min_intersection_mm3": 0.000611,
+        "max_intersection_mm3": 0.000739
+      },
+      "0.31": {
+        "angles": 24,
+        "min_intersection_mm3": 0.397285,
+        "max_intersection_mm3": 0.472545
+      }
+    },
+    "tilt_coupled": {
+      "0.01": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0,
+        "far_end_geometric_shift_mm": 0.038397
+      },
+      "0.05": {
+        "angles": 24,
+        "min_intersection_mm3": 1.360589,
+        "max_intersection_mm3": 1.3609,
+        "far_end_geometric_shift_mm": 0.191986
+      },
+      "0.1": {
+        "angles": 24,
+        "min_intersection_mm3": 5.495653,
+        "max_intersection_mm3": 5.500243,
+        "far_end_geometric_shift_mm": 0.383972
+      },
+      "0.3": {
+        "angles": 24,
+        "min_intersection_mm3": 23.209634,
+        "max_intersection_mm3": 23.279735,
+        "far_end_geometric_shift_mm": 1.151912
+      },
+      "0.5": {
+        "angles": 24,
+        "min_intersection_mm3": 41.129182,
+        "max_intersection_mm3": 41.35149,
+        "far_end_geometric_shift_mm": 1.919838
+      }
+    },
+    "far_end_distance_mm": 220,
+    "upper_bound_status": "not established: finite samples and shoulder/guide contact not interval certified",
+    "full_shoulder_contact": "zero tilt for ideal rigid planar shoulders",
+    "one_sided_shoulder_contact": "included in finite tilt probes, no global limit",
+    "free_unscrewing": "excluded: independent helical path permits larger axial travel"
+  },
+  "06_to_04": {
+    "condition": "fixed relative Z phase; rigid STL-derived solids; upper shoulder gap 0.01 mm for lateral/tilt",
+    "axial": {
+      "0.01": 0.0,
+      "0.29": 0.0,
+      "0.31": 1.160061,
+      "0.5": 24.210486
+    },
+    "lateral_all_azimuths": {
+      "0.1": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0
+      },
+      "0.2": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0
+      },
+      "0.29": {
+        "angles": 24,
+        "min_intersection_mm3": 0.000601,
+        "max_intersection_mm3": 0.000748
+      },
+      "0.31": {
+        "angles": 24,
+        "min_intersection_mm3": 0.397219,
+        "max_intersection_mm3": 0.472509
+      }
+    },
+    "tilt_coupled": {
+      "0.01": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0,
+        "far_end_geometric_shift_mm": 0.038397
+      },
+      "0.05": {
+        "angles": 24,
+        "min_intersection_mm3": 1.360154,
+        "max_intersection_mm3": 1.361027,
+        "far_end_geometric_shift_mm": 0.191986
+      },
+      "0.1": {
+        "angles": 24,
+        "min_intersection_mm3": 5.495654,
+        "max_intersection_mm3": 5.500173,
+        "far_end_geometric_shift_mm": 0.383972
+      },
+      "0.3": {
+        "angles": 24,
+        "min_intersection_mm3": 23.209635,
+        "max_intersection_mm3": 23.279736,
+        "far_end_geometric_shift_mm": 1.151912
+      },
+      "0.5": {
+        "angles": 24,
+        "min_intersection_mm3": 41.129048,
+        "max_intersection_mm3": 41.351491,
+        "far_end_geometric_shift_mm": 1.919838
+      }
+    },
+    "far_end_distance_mm": 220,
+    "upper_bound_status": "not established: finite samples and shoulder/guide contact not interval certified",
+    "full_shoulder_contact": "zero tilt for ideal rigid planar shoulders",
+    "one_sided_shoulder_contact": "included in finite tilt probes, no global limit",
+    "free_unscrewing": "excluded: independent helical path permits larger axial travel"
+  },
+  "04_to_07": {
+    "condition": "fixed relative Z phase; rigid STL-derived solids; upper shoulder gap 0.01 mm for lateral/tilt",
+    "axial": {
+      "0.01": 0.0,
+      "0.29": 0.0,
+      "0.31": 1.160302,
+      "0.5": 24.210845
+    },
+    "lateral_all_azimuths": {
+      "0.1": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0
+      },
+      "0.2": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0
+      },
+      "0.29": {
+        "angles": 24,
+        "min_intersection_mm3": 0.000611,
+        "max_intersection_mm3": 0.000739
+      },
+      "0.31": {
+        "angles": 24,
+        "min_intersection_mm3": 0.397285,
+        "max_intersection_mm3": 0.472545
+      }
+    },
+    "tilt_coupled": {
+      "0.01": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0,
+        "far_end_geometric_shift_mm": 0.038397
+      },
+      "0.05": {
+        "angles": 24,
+        "min_intersection_mm3": 1.360589,
+        "max_intersection_mm3": 1.360903,
+        "far_end_geometric_shift_mm": 0.191986
+      },
+      "0.1": {
+        "angles": 24,
+        "min_intersection_mm3": 5.49563,
+        "max_intersection_mm3": 5.500144,
+        "far_end_geometric_shift_mm": 0.383972
+      },
+      "0.3": {
+        "angles": 24,
+        "min_intersection_mm3": 23.209635,
+        "max_intersection_mm3": 23.279735,
+        "far_end_geometric_shift_mm": 1.151912
+      },
+      "0.5": {
+        "angles": 24,
+        "min_intersection_mm3": 41.129182,
+        "max_intersection_mm3": 41.35149,
+        "far_end_geometric_shift_mm": 1.919838
+      }
+    },
+    "far_end_distance_mm": 220,
+    "upper_bound_status": "not established: finite samples and shoulder/guide contact not interval certified",
+    "full_shoulder_contact": "zero tilt for ideal rigid planar shoulders",
+    "one_sided_shoulder_contact": "included in finite tilt probes, no global limit",
+    "free_unscrewing": "excluded: independent helical path permits larger axial travel"
+  },
+  "03_to_02": {
+    "condition": "fixed relative Z phase; rigid STL-derived solids; upper shoulder gap 0.01 mm for lateral/tilt",
+    "axial": {
+      "0.01": 0.0,
+      "0.29": 0.0,
+      "0.31": 1.431759,
+      "0.5": 29.374424
+    },
+    "lateral_all_azimuths": {
+      "0.1": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0
+      },
+      "0.2": {
+        "angles": 24,
+        "min_intersection_mm3": 0.0,
+        "max_intersection_mm3": 0.0
+      },
+      "0.29": {
+        "angles": 24,
+        "min_intersection_mm3": 2.1e-05,
+        "max_intersection_mm3": 9.4e-05
+      },
+      "0.31": {
+        "angles": 24,
+        "min_intersection_mm3": 0.466953,
+        "max_intersection_mm3": 0.636183
+      }
+    },
+    "tilt_coupled": {
+      "0.01": {
+        "angles": 24,
+        "min_intersection_mm3": 6.035075,
+        "max_intersection_mm3": 6.819724,
+        "far_end_geometric_shift_mm": 0.038397
+      },
+      "0.05": {
+        "angles": 24,
+        "min_intersection_mm3": 223.050542,
+        "max_intersection_mm3": 231.680583,
+        "far_end_geometric_shift_mm": 0.191986
+      },
+      "0.1": {
+        "angles": 24,
+        "min_intersection_mm3": 516.265348,
+        "max_intersection_mm3": 538.846372,
+        "far_end_geometric_shift_mm": 0.383972
+      },
+      "0.3": {
+        "angles": 24,
+        "min_intersection_mm3": 1700.536567,
+        "max_intersection_mm3": 1773.639061,
+        "far_end_geometric_shift_mm": 1.151912
+      },
+      "0.5": {
+        "angles": 24,
+        "min_intersection_mm3": 2889.336552,
+        "max_intersection_mm3": 3012.364252,
+        "far_end_geometric_shift_mm": 1.919838
+      }
+    },
+    "far_end_distance_mm": 220,
+    "upper_bound_status": "not established: finite samples and shoulder/guide contact not interval certified",
+    "full_shoulder_contact": "zero tilt for ideal rigid planar shoulders",
+    "one_sided_shoulder_contact": "included in finite tilt probes, no global limit",
+    "free_unscrewing": "excluded: independent helical path permits larger axial travel"
+  }
+}

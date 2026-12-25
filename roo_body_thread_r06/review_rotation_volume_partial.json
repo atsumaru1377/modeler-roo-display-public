@@ -1,0 +1,12 @@
+{
+  "standard_2": {
+    "sample_count": 360,
+    "maximum_intersection_mm3": 0.0,
+    "first_positive_degree": null
+  },
+  "extended_3": {
+    "sample_count": 360,
+    "maximum_intersection_mm3": 0.0,
+    "first_positive_degree": null
+  }
+}

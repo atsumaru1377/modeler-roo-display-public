@@ -1,0 +1,78 @@
+{
+  "01_tile_r06_AF201p6_key68.stl": {
+    "triangles": 92,
+    "defective_edges": 0
+  },
+  "02_lock_r06_D198_P24_c030.stl": {
+    "triangles": 13024,
+    "defective_edges": 0
+  },
+  "03_rotor_r06_D240_P24_fit030.stl": {
+    "triangles": 12674,
+    "defective_edges": 0
+  },
+  "04_base_r06_D224_P24_c030.stl": {
+    "triangles": 64594,
+    "defective_edges": 0
+  },
+  "05_foot_r06_L205_key16.stl": {
+    "triangles": 2124,
+    "defective_edges": 0
+  },
+  "06_mast_r06_H148_P24_c030.stl": {
+    "triangles": 53926,
+    "defective_edges": 0
+  },
+  "07_cap_r06_D104_P24_c030.stl": {
+    "triangles": 27208,
+    "defective_edges": 0
+  },
+  "08_OPT_shim_r06_OD11_ID8p4_h1p8.stl": {
+    "triangles": 1024,
+    "defective_edges": 0
+  },
+  "T1_roller_r06_pin84.stl": {
+    "triangles": 76,
+    "defective_edges": 0
+  },
+  "T36_male_r06_D36_P24.stl": {
+    "triangles": 26454,
+    "defective_edges": 0
+  },
+  "T36_ring_r06_D36_P24_c030.stl": {
+    "triangles": 27726,
+    "defective_edges": 0
+  },
+  "T3_tab_r06_w62.stl": {
+    "triangles": 36,
+    "defective_edges": 0
+  },
+  "T4_1_r06_c020.stl": {
+    "triangles": 148,
+    "defective_edges": 0
+  },
+  "T4_2_r06_c030.stl": {
+    "triangles": 244,
+    "defective_edges": 0
+  },
+  "T4_3_r06_c040.stl": {
+    "triangles": 340,
+    "defective_edges": 0
+  },
+  "T5_foot_r06_key16.stl": {
+    "triangles": 2030,
+    "defective_edges": 0
+  },
+  "T6_base_r06_key16.stl": {
+    "triangles": 1506,
+    "defective_edges": 0
+  },
+  "T80_male_r06_D80_P24.stl": {
+    "triangles": 12538,
+    "defective_edges": 0
+  },
+  "T80_ring_r06_D80_P24_c030.stl": {
+    "triangles": 13490,
+    "defective_edges": 0
+  }
+}

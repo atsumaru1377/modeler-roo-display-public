@@ -1,0 +1,142 @@
+{
+  "walls": {
+    "02": {
+      "minimum_mm": 58.7,
+      "location_mm": [
+        15.4221,
+        37.2324,
+        2.8
+      ],
+      "direction": [
+        0.382683,
+        0.92388,
+        0
+      ],
+      "opposing_location_mm": [
+        37.8857,
+        91.4641,
+        2.8
+      ],
+      "sample_count": 3136,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.2,
+      "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+    },
+    "03": {
+      "minimum_mm": 14.55,
+      "location_mm": [
+        15.5426,
+        -18.9388,
+        30.8
+      ],
+      "direction": [
+        0.634393,
+        -0.77301,
+        0
+      ],
+      "opposing_location_mm": [
+        24.7731,
+        -30.1861,
+        30.8
+      ],
+      "sample_count": 1472,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.2,
+      "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+    },
+    "04": {
+      "minimum_mm": 3.2,
+      "location_mm": [
+        -9.8995,
+        -9.8995,
+        72.2
+      ],
+      "direction": [
+        -0.707107,
+        -0.707107,
+        0
+      ],
+      "opposing_location_mm": [
+        -12.1622,
+        -12.1622,
+        72.2
+      ],
+      "sample_count": 2176,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.2,
+      "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+    },
+    "06": {
+      "minimum_mm": 3.05,
+      "location_mm": [
+        -2.7313,
+        13.731,
+        155.0
+      ],
+      "direction": [
+        -0.19509,
+        0.980785,
+        0
+      ],
+      "opposing_location_mm": [
+        -3.3263,
+        16.7224,
+        155.0
+      ],
+      "sample_count": 2240,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.2,
+      "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+    },
+    "07": {
+      "minimum_mm": 32.95,
+      "location_mm": [
+        18.1,
+        0.0,
+        19.0
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0
+      ],
+      "opposing_location_mm": [
+        51.05,
+        0.0,
+        19.0
+      ],
+      "sample_count": 2304,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.2,
+      "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+    },
+    "foot_cutout": {
+      "minimum_mm": 5.75802,
+      "location_mm": [
+        0.34337,
+        -106.23876,
+        6.38902
+      ],
+      "opposing_location_mm": [
+        0.39362,
+        -111.99657,
+        6.38902
+      ],
+      "direction": [
+        0.008727,
+        -0.999962,
+        0.0
+      ],
+      "sample_count": 40502,
+      "face_counts": [
+        4131,
+        720
+      ],
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.0001,
+      "domain": "04 foot keyhole wall r40..110, z1..7 versus disk rim r111.8..112.2; all six sectors; no shared edge"
+    }
+  },
+  "status": "partial",
+  "seat_cutout": "unverified"
+}
