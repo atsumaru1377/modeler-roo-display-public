@@ -23,17 +23,19 @@ r05 の肩位置・座面高さ・段間220 mm・回転部の案内と抜け止�
 2. 下段の棚を04の案内円筒へ下ろす。06を下段04の肩面まで右に約3回転締め、その上に上段04を同じく締める。上段棚を下ろし、07を上段04へ締める。
 3. 増設時は展示物をすべて降ろし、07を外してから06、04、組んだ棚、07の順に追加する。各棚は固定軸と別々に手で回す。02は棚と一緒に回る。固定ねじを意図的に緩める操作と、着座したままのがたは別の動作である。
 
-X2D・PLA Basic・0.4 mm ノズル・積層0.20 mmは旧版と試験片の造形開始条件です。接合部は壁4周・上下面5層・Gyroid25%を初期条件としますが、r06の造形に成功した証拠ではありません。07のねじ周りの同軸断面最小肉厚は32.94 mm（r05は19.91 mm）です。以前の1.7 mmは円錐の高さを半径と誤読した値で、該当する薄肉部はありません。これらは強度値ではありません。新ねじ用の試験片と本体を同一条件で印刷してから、組立てと保持を実物で評価してください。
+X2D・PLA Basic・0.4 mm ノズル・積層0.20 mmは旧版と試験片の造形開始条件です。接合部は壁4周・上下面5層・Gyroid25%を初期条件としますが、r06の造形に成功した証拠ではありません。07の以前の同軸断面標本32.94 mmに対し、実STLの雌ねじ軸範囲の全方位下限～内部線分は32.175886～32.188478 mmです。以前の1.7 mmは円錐の高さを半径と誤読した値で、該当する薄肉部はありません。これらは強度値ではありません。新ねじ用の試験片と本体を同一条件で印刷してから、組立てと保持を実物で評価してください。
 
 ## 検証記録と再生成
 
-`source/build.py` が形状原本、`checks_r06.json` が部品寸法・STL再読込・CAD干渉記録、`stl_edges_r06.json` が各STLの閉辺記録です。[寸法とがたの算定](geometry_report.md)と[独立レビュー後の追加検査](review_followup.md)を参照してください。追加検査のT4/T5は個別に通過し、T3の03座面溝は未達です。生成の離散姿勢は最大軸刻み0.06 mmで、全連続経路の保証ではありません。半径隙間の0.30 mmは形状式からの公称値です。拘束回転で肩着座時の軸方向は肩で下向き0、逆向きは式の斜面勾配1と半径隙間0.30から公称0.30 mm、局所横ずれは公称0.30 mmです。自由回転でのねじ戻しはこのがた上限の対象外です。実STLの固定位相・連続接合姿勢については、安全側の軸上限0.73 mm、横上限T36=1.27/T80=1.18 mmを別途区間検証した。傾きと遠端の上限は追加検査記録を参照してください。造形品のがたと安定性は未検証です。
+`source/build.py` が形状原本、`checks_r06.json` が部品寸法・STL再読込・CAD干渉記録、`stl_edges_r06.json` が各STLの閉辺記録です。[寸法とがたの算定](geometry_report.md)と[独立レビュー後の追加検査](review_followup.md)を参照してください。T3/T4/T5は記載したCAD幾何範囲で検査済みで、独立再レビューは未了です。生成の離散姿勢は最大軸刻み0.06 mmで、全連続経路の保証ではありません。半径隙間の0.30 mmは形状式からの公称値です。拘束回転で肩着座時の軸方向は肩で下向き0、逆向きは式の斜面勾配1と半径隙間0.30から公称0.30 mm、局所横ずれは公称0.30 mmです。自由回転でのねじ戻しはこのがた上限の対象外です。実STLの固定位相・連続接合姿勢については、安全側の軸上限0.73 mm、横上限T36=1.27/T80=1.18 mmを別途区間検証した。傾きと遠端の上限は追加検査記録を参照してください。造形品のがたと安定性は未検証です。
 
 Blender 5.2、manifold3d 4.0.0 を使用します。下記をリポジトリのルートで実行します。
 
 ```sh
 uv pip install --target roo_body_thread_r06/.deps --python-version 3.13 --no-deps manifold3d==4.0.0
 /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --python-exit-code 1 --python roo_body_thread_r06/source/build.py -- --out roo_body_thread_r06 --views --beauty
+/Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --python-exit-code 1 --python roo_body_thread_r06/source/review_verify.py -- --root roo_body_thread_r06
+python3 roo_body_thread_r06/source/assemble_review_checks.py
 python3 roo_body_thread_r06/source/strip_png_metadata.py roo_body_thread_r06
 python3 roo_body_thread_r06/source/verify.py
 python3 -m unittest discover -s roo_body_thread_r06/tests -v

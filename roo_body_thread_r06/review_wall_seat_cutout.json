@@ -1,0 +1,62 @@
+{
+  "minimum_mm": 9.800003,
+  "certified_lower_mm": 9.799998,
+  "interior_witness_mm": 9.800003,
+  "interior_witness_clearance_mm": 0.002687,
+  "location_mm": [
+    64.843033,
+    67.64061,
+    10.6
+  ],
+  "opposing_location_mm": [
+    69.75235,
+    76.122276,
+    10.6
+  ],
+  "direction": [
+    0.5009506,
+    0.8654759,
+    0.0
+  ],
+  "sample_count": 432,
+  "method": "opposing_triangle_distance",
+  "precision_mm": 0.002,
+  "domain": "03 vertical key-slot source facets z10..26.2 versus same-sector hex outer-flat source facets; nonadjacent STL triangle point pairs with open material segment, all six sectors",
+  "stl_sha256": "98dc2e0a6043ea6f16df5bd2f9bc52471e835cde7a36aecc7d9e47530396ed34",
+  "source_face_ids": [
+    12538,
+    12128
+  ],
+  "slot_facets": 132,
+  "rim_facets": 24,
+  "sector_minimum_mm": {
+    "0": {
+      "lower_mm": 9.800003,
+      "interior_witness_mm": 9.800009
+    },
+    "60": {
+      "lower_mm": 9.799998,
+      "interior_witness_mm": 9.800003
+    },
+    "120": {
+      "lower_mm": 9.799998,
+      "interior_witness_mm": 9.800003
+    },
+    "180": {
+      "lower_mm": 9.800003,
+      "interior_witness_mm": 9.800009
+    },
+    "240": {
+      "lower_mm": 9.799998,
+      "interior_witness_mm": 9.800003
+    },
+    "300": {
+      "lower_mm": 9.799998,
+      "interior_witness_mm": 9.800003
+    }
+  },
+  "shared_vertex_pairs_excluded": 96,
+  "limit": "The reported lower/witness interval applies to nonincident slot/rim STL facet pairs in the stated domain. Shared opening edges and face pairs incident to them are excluded; their zero distance is not a material wall. A boundary shortest pair can have no interior segment, so the nearby material-interior witness is used. This is not a global surface minimum or a strength/print guarantee.",
+  "bounded_minimum_mm": 9.800003,
+  "ray_sample_minimum_mm": null
+}

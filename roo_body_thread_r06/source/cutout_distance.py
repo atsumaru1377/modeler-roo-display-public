@@ -61,21 +61,25 @@ def measure(obj,cutout,exterior,inside):
         if cutout(center,tri.normal):inner.append(points)
         if exterior(center,tri.normal):outer.append(points)
     if not inner or not outer:raise ValueError(f'empty face class: {len(inner)}, {len(outer)}')
-    best=None;examined=0
+    best=None;examined=0;lower=float('inf')
     for a in inner:
         for b in outer:
             if best is not None and bounds_distance(a,b)>=best[0]:continue
             p,q=triangle_pair(a,b);dist=(p-q).length;examined+=1
+            lower=min(lower,dist)
             if dist<.02:raise ValueError('adjacent boundary or ambiguous face classes')
             if best is None or dist<best[0]:
                 if material_segment(p,q):
                     best=(dist,p,q)
     if best is None:raise ValueError('no material-interior point pair in domain')
     distance,p,q=best
+    if distance-lower>.01:raise ValueError(f'interior witness {distance:.6f} does not reach classified-face lower bound {lower:.6f} within 0.01 mm')
     if not material_segment(p,q):raise ValueError('minimum segment is not wholly inside material')
     return {'minimum_mm':round(distance,5),
+            'certified_lower_mm':round(lower,5),
+            'bounded_minimum_mm':round(distance,5),
             'location_mm':[round(x,5) for x in p],
             'opposing_location_mm':[round(x,5) for x in q],
             'direction':[round(x,6) for x in (q-p).normalized()],
             'sample_count':examined,'face_counts':[len(inner),len(outer)],
-            'method':'opposing_triangle_distance','precision_mm':.0001}
+            'method':'opposing_triangle_distance','precision_mm':.01}

@@ -1,0 +1,262 @@
+{
+  "02_female": {
+    "part": "02",
+    "side": "female",
+    "z_range_mm": [
+      0.0,
+      5.2
+    ],
+    "inner_radial_class_mm": [
+      38.8,
+      41.0
+    ],
+    "outer_radial_floor_mm": 90.0,
+    "inner_facets_after_clipping": 11098,
+    "outer_facets_after_clipping": 768,
+    "inner_max_radius_mm": 40.300448,
+    "outer_min_radius_mm": 98.992538,
+    "radial_lower_bound_mm": 58.69209,
+    "lower_bound_basis": "For every inner/outer point pair, Euclidean distance >= outer radius - inner radius >= min outer facet radius - max inner vertex radius; STL triangles are clipped to the complete axial slab.",
+    "status": "bounded_by_radial_inequality_and_interior_witness",
+    "minimum_mm": 58.695124,
+    "interior_witness_mm": 58.695124,
+    "precision_mm": 0.02,
+    "location_mm": [
+      39.526066,
+      -7.862324,
+      6e-06
+    ],
+    "opposing_location_mm": [
+      96.948456,
+      -20.019081,
+      0.005227
+    ],
+    "direction": [
+      0.9783162,
+      -0.207117,
+      8.89e-05
+    ],
+    "source_face_ids": [
+      7497,
+      9322
+    ],
+    "witness_count": 11539,
+    "method": "opposing_triangle_distance"
+  },
+  "03_male": {
+    "part": "03",
+    "side": "male",
+    "z_range_mm": [
+      26.2,
+      31.0
+    ],
+    "inner_radial_class_mm": [
+      24.3,
+      24.7
+    ],
+    "outer_radial_floor_mm": 35.0,
+    "inner_facets_after_clipping": 768,
+    "outer_facets_after_clipping": 9414,
+    "inner_max_radius_mm": 24.500001,
+    "outer_min_radius_mm": 38.847073,
+    "radial_lower_bound_mm": 14.347072,
+    "lower_bound_basis": "For every inner/outer point pair, Euclidean distance >= outer radius - inner radius >= min outer facet radius - max inner vertex radius; STL triangles are clipped to the complete axial slab.",
+    "status": "bounded_by_radial_inequality_and_interior_witness",
+    "minimum_mm": 14.348915,
+    "interior_witness_mm": 14.348915,
+    "precision_mm": 0.02,
+    "location_mm": [
+      -13.611393,
+      -20.371058,
+      30.995199
+    ],
+    "opposing_location_mm": [
+      -21.436733,
+      -32.398335,
+      31.0
+    ],
+    "direction": [
+      -0.5453611,
+      -0.8382012,
+      0.0003346
+    ],
+    "source_face_ids": [
+      49,
+      1780
+    ],
+    "witness_count": 1024,
+    "method": "opposing_triangle_distance"
+  },
+  "04_male": {
+    "part": "04",
+    "side": "male",
+    "z_range_mm": [
+      72.0,
+      79.2
+    ],
+    "inner_radial_class_mm": [
+      13.8,
+      14.2
+    ],
+    "outer_radial_floor_mm": 16.5,
+    "inner_facets_after_clipping": 576,
+    "outer_facets_after_clipping": 23885,
+    "inner_max_radius_mm": 14.000001,
+    "outer_min_radius_mm": 16.84873,
+    "radial_lower_bound_mm": 2.848729,
+    "lower_bound_basis": "For every inner/outer point pair, Euclidean distance >= outer radius - inner radius >= min outer facet radius - max inner vertex radius; STL triangles are clipped to the complete axial slab.",
+    "status": "bounded_by_radial_inequality_and_interior_witness",
+    "minimum_mm": 2.848856,
+    "interior_witness_mm": 2.848856,
+    "precision_mm": 0.02,
+    "location_mm": [
+      -13.634277,
+      3.179068,
+      79.192795
+    ],
+    "opposing_location_mm": [
+      -16.406044,
+      3.837274,
+      79.199997
+    ],
+    "direction": [
+      -0.9729404,
+      0.2310424,
+      0.0025281
+    ],
+    "source_face_ids": [
+      23045,
+      25015
+    ],
+    "witness_count": 768,
+    "method": "opposing_triangle_distance"
+  },
+  "04_female": {
+    "part": "04",
+    "side": "female",
+    "z_range_mm": [
+      0.0,
+      7.6
+    ],
+    "inner_radial_class_mm": [
+      17.0,
+      19.0
+    ],
+    "outer_radial_floor_mm": 20.0,
+    "inner_facets_after_clipping": 25170,
+    "outer_facets_after_clipping": 7277,
+    "inner_max_radius_mm": 18.300309,
+    "outer_min_radius_mm": 43.05,
+    "radial_lower_bound_mm": 24.749691,
+    "lower_bound_basis": "For every inner/outer point pair, Euclidean distance >= outer radius - inner radius >= min outer facet radius - max inner vertex radius; STL triangles are clipped to the complete axial slab.",
+    "status": "lower_bound_only; thicker than male slab"
+  },
+  "06_male": {
+    "part": "06",
+    "side": "male",
+    "z_range_mm": [
+      148.0,
+      155.2
+    ],
+    "inner_radial_class_mm": [
+      13.8,
+      14.2
+    ],
+    "outer_radial_floor_mm": 16.5,
+    "inner_facets_after_clipping": 576,
+    "outer_facets_after_clipping": 23879,
+    "inner_max_radius_mm": 14.000001,
+    "outer_min_radius_mm": 16.84873,
+    "radial_lower_bound_mm": 2.848729,
+    "lower_bound_basis": "For every inner/outer point pair, Euclidean distance >= outer radius - inner radius >= min outer facet radius - max inner vertex radius; STL triangles are clipped to the complete axial slab.",
+    "status": "bounded_by_radial_inequality_and_interior_witness",
+    "minimum_mm": 2.848856,
+    "interior_witness_mm": 2.848856,
+    "precision_mm": 0.02,
+    "location_mm": [
+      -13.634277,
+      3.179068,
+      155.192795
+    ],
+    "opposing_location_mm": [
+      -16.406044,
+      3.837274,
+      155.199997
+    ],
+    "direction": [
+      -0.9729404,
+      0.2310424,
+      0.0025281
+    ],
+    "source_face_ids": [
+      19796,
+      21138
+    ],
+    "witness_count": 768,
+    "method": "opposing_triangle_distance"
+  },
+  "06_female": {
+    "part": "06",
+    "side": "female",
+    "z_range_mm": [
+      0.0,
+      7.6
+    ],
+    "inner_radial_class_mm": [
+      17.0,
+      19.0
+    ],
+    "outer_radial_floor_mm": 20.0,
+    "inner_facets_after_clipping": 25170,
+    "outer_facets_after_clipping": 768,
+    "inner_max_radius_mm": 18.300309,
+    "outer_min_radius_mm": 51.996081,
+    "radial_lower_bound_mm": 33.695772,
+    "lower_bound_basis": "For every inner/outer point pair, Euclidean distance >= outer radius - inner radius >= min outer facet radius - max inner vertex radius; STL triangles are clipped to the complete axial slab.",
+    "status": "lower_bound_only; thicker than male slab"
+  },
+  "07_female": {
+    "part": "07",
+    "side": "female",
+    "z_range_mm": [
+      18.4,
+      26.0
+    ],
+    "inner_radial_class_mm": [
+      17.0,
+      19.0
+    ],
+    "outer_radial_floor_mm": 30.0,
+    "inner_facets_after_clipping": 25314,
+    "outer_facets_after_clipping": 1280,
+    "inner_max_radius_mm": 18.300309,
+    "outer_min_radius_mm": 50.476196,
+    "radial_lower_bound_mm": 32.175886,
+    "lower_bound_basis": "For every inner/outer point pair, Euclidean distance >= outer radius - inner radius >= min outer facet radius - max inner vertex radius; STL triangles are clipped to the complete axial slab.",
+    "status": "bounded_by_radial_inequality_and_interior_witness",
+    "minimum_mm": 32.188478,
+    "interior_witness_mm": 32.188478,
+    "precision_mm": 0.02,
+    "location_mm": [
+      -0.897938,
+      18.277956,
+      19.237829
+    ],
+    "opposing_location_mm": [
+      -2.082069,
+      50.433735,
+      18.4
+    ],
+    "direction": [
+      -0.0367874,
+      0.9989842,
+      -0.0260289
+    ],
+    "source_face_ids": [
+      8392,
+      13685
+    ],
+    "witness_count": 2096,
+    "method": "opposing_triangle_distance"
+  }
+}

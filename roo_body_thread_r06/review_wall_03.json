@@ -1,22 +1,27 @@
 {
-  "minimum_mm": 14.55,
+  "minimum_mm": 14.348915,
+  "bounded_minimum_mm": 14.348915,
+  "certified_lower_mm": 14.347072,
   "location_mm": [
-    15.5426,
-    -18.9388,
-    30.8
-  ],
-  "direction": [
-    0.634393,
-    -0.77301,
-    0
+    -13.611393,
+    -20.371058,
+    30.995199
   ],
   "opposing_location_mm": [
-    24.7731,
-    -30.1861,
-    30.8
+    -21.436733,
+    -32.398335,
+    31.0
   ],
-  "sample_count": 1472,
+  "direction": [
+    -0.5453611,
+    -0.8382012,
+    0.0003346
+  ],
+  "sample_count": 10182,
   "method": "opposing_triangle_distance",
-  "precision_mm": 0.2,
-  "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+  "precision_mm": 0.02,
+  "domain": "03 male full STL triangle axial slab [26.2, 31.0] mm, all angles; inner/outer radial classes [24.3, 24.7] / >= 35.0 mm; radial lower bound and solid-interior witness",
+  "ray_sample_minimum_mm": 14.55,
+  "ray_sample_count": 1472,
+  "measurement_limit": "Bound applies to named screw-side slab and classified opposing faces, not every surface or print strength."
 }

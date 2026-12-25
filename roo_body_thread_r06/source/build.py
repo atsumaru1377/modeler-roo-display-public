@@ -68,10 +68,12 @@ def hexagon(h):
  k=2/sqrt(3)
  return spin(add([M.cylinder(.6,S-.6*k,S,quality=6),up(M.cylinder(h-1.2,S,quality=6),.6),up(M.cylinder(.6,S,S-.6*k,quality=6),h-.6)]),30)
 # Vertical drop-in joint, wider toward the axis. Slots are open upward.
-def key(c,h):
+def key_outline(c):
  # The sloping edge joins (73,31) to (91,22).
  q=c*sqrt(1.25)
- return m.CrossSection([[(68-c,-28-c),(71-c,-31-c),(73,-31-q),(91,-22-q),(109,-22-q),(109,22+q),(91,22+q),(73,31+q),(71-c,31+c),(68-c,28+c)]]).extrude(h)
+ return [(68-c,-28-c),(71-c,-31-c),(73,-31-q),(91,-22-q),(109,-22-q),(109,22+q),(91,22+q),(73,31+q),(71-c,31+c),(68-c,28+c)]
+def key(c,h):
+ return m.CrossSection([key_outline(c)]).extrude(h)
 seat=hexagon(16).translate((P,0,0))+key(0,16)
 save('tile',seat.translate((-P,0,0)),'01_tile_r06_AF201p6_key68',12,[P+A-68,2*S,16])
 import numpy as np
@@ -137,6 +139,9 @@ save('core',core,'02_lock_r06_D198_P24_c%03d'%ct,2,[198,198,10])
 def cutout(c):return up(key(c,18),10)
 hub=diff(C(120,0,10,n=360)+up(hexagon(16.2),10)+up(male80(),26.2),[C(24+a.guide,-1,38,n=256)]+[spin(cutout(a.fit),t) for t in six])
 save('hub',hub,'03_rotor_r06_D240_P24_fit%03d'%round(a.fit*100),2,[240,240,31.0])
+# The source-face labels are verification data for the already exported STL.
+from seat_provenance import write_labels
+write_labels(st/(recs['hub']['name']+'.stl'),out/'seat_source_faces_r06.json',key_outline(a.fit),A)
 def saddles():
  return add([box(u,-10,7.5,v,10,26)-box(47.6,-4.2,17,78.4,4.2,28) for u,v in [(44,57.5),(68.5,82)]])
 

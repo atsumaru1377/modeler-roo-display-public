@@ -1,16 +1,19 @@
-"""Combine independently measured review evidence without filling missing T3."""
+"""Combine independently measured review evidence after each domain passes."""
 import json
 from pathlib import Path
 
 root=Path(__file__).resolve().parents[1]
 read=lambda name:json.loads((root/name).read_text())
-walls=read('review_walls_partial.json')['walls']
+walls=read('review_walls_r06.json')['walls']
 interval=read('review_interval_partial.json')
 finite=read('review_nonthread_partial.json')
 rotation=read('review_rotation_envelope.json')
 locked=read('review_locked_bounds_r06.json')
 pairs=read('review_pairs_partial.json')['compatibility']
-assert 'seat_cutout' not in walls
+assert set(('02','03','04','06','07','foot_cutout','seat_cutout'))<=walls.keys()
+assert all(v['minimum_mm']>0 and v['certified_lower_mm']>0 and
+           v['minimum_mm']-v['certified_lower_mm']<=v['precision_mm']
+           for v in walls.values())
 assert all(row['interior_crossings']==0 for route in interval['foot_all_sockets'].values() for row in route)
 assert all(row['interior_crossings']==0 for row in interval['seat_all_slots'].values())
 assert all(row['interior_crossings']==0 for group in interval['foot_neighbors'].values() for route in group.values() for row in route)
@@ -45,16 +48,18 @@ compatibility={
 }
 assert all(v['evidence'] for v in compatibility.values())
 review={
-    'status':'partial: T3 seat_cutout unverified; no pass record fabricated',
+    'status':'T3/T4/T5/compatibility CAD geometry measured in recorded domains; independent review pending',
     'walls':walls,
     'locked_motion':{k:v for k,v in locked.items() if k!='stack'},
     'non_thread_paths':non_thread,
     'rotation':{k:rotation[k] for k in ('standard_2','extended_3')},
     'compatibility':compatibility,
-    'missing':['walls.seat_cutout'],
-    'records':['review_walls_partial.json','review_interval_partial.json',
+    'missing':[],
+    'records':['review_walls_r06.json','review_radial_samples_r06.json',
+               'review_radial_walls_r06.json','seat_source_faces_r06.json',
+               'review_interval_partial.json',
                'review_nonthread_partial.json','review_rotation_envelope.json',
                'review_locked_bounds_r06.json','review_pairs_partial.json'],
 }
 (root/'review_checks_r06.json').write_text(json.dumps(review,indent=2,ensure_ascii=False)+'\n')
-print('Assembled partial review checks; seat_cutout remains missing')
+print('Assembled measured review checks in the stated CAD domains')

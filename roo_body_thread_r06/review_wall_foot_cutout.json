@@ -1,5 +1,7 @@
 {
   "minimum_mm": 5.75802,
+  "certified_lower_mm": 5.74978,
+  "bounded_minimum_mm": 5.75802,
   "location_mm": [
     0.34337,
     -106.23876,
@@ -21,6 +23,8 @@
     720
   ],
   "method": "opposing_triangle_distance",
-  "precision_mm": 0.0001,
-  "domain": "04 foot keyhole wall r40..110, z1..7 versus disk rim r111.8..112.2; all six sectors; no shared edge"
+  "precision_mm": 0.01,
+  "domain": "04 foot keyhole wall r40..110, z1..7 versus disk rim r111.8..112.2; all six sectors; no shared edge",
+  "ray_sample_minimum_mm": null,
+  "measurement_limit": "Minimum is for the classified keyhole/rim triangle faces, not every face of part 04."
 }

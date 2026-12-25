@@ -1,0 +1,234 @@
+{
+  "walls": {
+    "02": {
+      "minimum_mm": 58.695124,
+      "bounded_minimum_mm": 58.695124,
+      "certified_lower_mm": 58.69209,
+      "location_mm": [
+        39.526066,
+        -7.862324,
+        6e-06
+      ],
+      "opposing_location_mm": [
+        96.948456,
+        -20.019081,
+        0.005227
+      ],
+      "direction": [
+        0.9783162,
+        -0.207117,
+        8.89e-05
+      ],
+      "sample_count": 11866,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.02,
+      "domain": "02 female full STL triangle axial slab [0.0, 5.2] mm, all angles; inner/outer radial classes [38.8, 41.0] / >= 90.0 mm; radial lower bound and solid-interior witness",
+      "ray_sample_minimum_mm": 58.7,
+      "ray_sample_count": 3136,
+      "measurement_limit": "Bound applies to named screw-side slab and classified opposing faces, not every surface or print strength."
+    },
+    "03": {
+      "minimum_mm": 14.348915,
+      "bounded_minimum_mm": 14.348915,
+      "certified_lower_mm": 14.347072,
+      "location_mm": [
+        -13.611393,
+        -20.371058,
+        30.995199
+      ],
+      "opposing_location_mm": [
+        -21.436733,
+        -32.398335,
+        31.0
+      ],
+      "direction": [
+        -0.5453611,
+        -0.8382012,
+        0.0003346
+      ],
+      "sample_count": 10182,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.02,
+      "domain": "03 male full STL triangle axial slab [26.2, 31.0] mm, all angles; inner/outer radial classes [24.3, 24.7] / >= 35.0 mm; radial lower bound and solid-interior witness",
+      "ray_sample_minimum_mm": 14.55,
+      "ray_sample_count": 1472,
+      "measurement_limit": "Bound applies to named screw-side slab and classified opposing faces, not every surface or print strength."
+    },
+    "04": {
+      "minimum_mm": 2.848856,
+      "bounded_minimum_mm": 2.848856,
+      "certified_lower_mm": 2.848729,
+      "location_mm": [
+        -13.634277,
+        3.179068,
+        79.192795
+      ],
+      "opposing_location_mm": [
+        -16.406044,
+        3.837274,
+        79.199997
+      ],
+      "direction": [
+        -0.9729404,
+        0.2310424,
+        0.0025281
+      ],
+      "sample_count": 24461,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.02,
+      "domain": "04 male full STL triangle axial slab [72.0, 79.2] mm, all angles; inner/outer radial classes [13.8, 14.2] / >= 16.5 mm; radial lower bound and solid-interior witness",
+      "ray_sample_minimum_mm": 3.2,
+      "ray_sample_count": 2176,
+      "measurement_limit": "Bound applies to named screw-side slab and classified opposing faces, not every surface or print strength.",
+      "female_receiver_lower_bound_mm": 24.749691
+    },
+    "06": {
+      "minimum_mm": 2.848856,
+      "bounded_minimum_mm": 2.848856,
+      "certified_lower_mm": 2.848729,
+      "location_mm": [
+        -13.634277,
+        3.179068,
+        155.192795
+      ],
+      "opposing_location_mm": [
+        -16.406044,
+        3.837274,
+        155.199997
+      ],
+      "direction": [
+        -0.9729404,
+        0.2310424,
+        0.0025281
+      ],
+      "sample_count": 24455,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.02,
+      "domain": "06 male full STL triangle axial slab [148.0, 155.2] mm, all angles; inner/outer radial classes [13.8, 14.2] / >= 16.5 mm; radial lower bound and solid-interior witness",
+      "ray_sample_minimum_mm": 3.05,
+      "ray_sample_count": 2240,
+      "measurement_limit": "Bound applies to named screw-side slab and classified opposing faces, not every surface or print strength.",
+      "female_receiver_lower_bound_mm": 33.695772
+    },
+    "07": {
+      "minimum_mm": 32.188478,
+      "bounded_minimum_mm": 32.188478,
+      "certified_lower_mm": 32.175886,
+      "location_mm": [
+        -0.897938,
+        18.277956,
+        19.237829
+      ],
+      "opposing_location_mm": [
+        -2.082069,
+        50.433735,
+        18.4
+      ],
+      "direction": [
+        -0.0367874,
+        0.9989842,
+        -0.0260289
+      ],
+      "sample_count": 26594,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.02,
+      "domain": "07 female full STL triangle axial slab [18.4, 26.0] mm, all angles; inner/outer radial classes [17.0, 19.0] / >= 30.0 mm; radial lower bound and solid-interior witness",
+      "ray_sample_minimum_mm": 32.95,
+      "ray_sample_count": 2304,
+      "measurement_limit": "Bound applies to named screw-side slab and classified opposing faces, not every surface or print strength."
+    },
+    "foot_cutout": {
+      "minimum_mm": 5.75802,
+      "certified_lower_mm": 5.74978,
+      "bounded_minimum_mm": 5.75802,
+      "location_mm": [
+        0.34337,
+        -106.23876,
+        6.38902
+      ],
+      "opposing_location_mm": [
+        0.39362,
+        -111.99657,
+        6.38902
+      ],
+      "direction": [
+        0.008727,
+        -0.999962,
+        0.0
+      ],
+      "sample_count": 40502,
+      "face_counts": [
+        4131,
+        720
+      ],
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.01,
+      "domain": "04 foot keyhole wall r40..110, z1..7 versus disk rim r111.8..112.2; all six sectors; no shared edge",
+      "ray_sample_minimum_mm": null,
+      "measurement_limit": "Minimum is for the classified keyhole/rim triangle faces, not every face of part 04."
+    },
+    "seat_cutout": {
+      "minimum_mm": 9.800003,
+      "certified_lower_mm": 9.799998,
+      "interior_witness_mm": 9.800003,
+      "interior_witness_clearance_mm": 0.002687,
+      "location_mm": [
+        64.843033,
+        67.64061,
+        10.6
+      ],
+      "opposing_location_mm": [
+        69.75235,
+        76.122276,
+        10.6
+      ],
+      "direction": [
+        0.5009506,
+        0.8654759,
+        0.0
+      ],
+      "sample_count": 432,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.002,
+      "domain": "03 vertical key-slot source facets z10..26.2 versus same-sector hex outer-flat source facets; nonadjacent STL triangle point pairs with open material segment, all six sectors",
+      "stl_sha256": "98dc2e0a6043ea6f16df5bd2f9bc52471e835cde7a36aecc7d9e47530396ed34",
+      "source_face_ids": [
+        12538,
+        12128
+      ],
+      "slot_facets": 132,
+      "rim_facets": 24,
+      "sector_minimum_mm": {
+        "0": {
+          "lower_mm": 9.800003,
+          "interior_witness_mm": 9.800009
+        },
+        "60": {
+          "lower_mm": 9.799998,
+          "interior_witness_mm": 9.800003
+        },
+        "120": {
+          "lower_mm": 9.799998,
+          "interior_witness_mm": 9.800003
+        },
+        "180": {
+          "lower_mm": 9.800003,
+          "interior_witness_mm": 9.800009
+        },
+        "240": {
+          "lower_mm": 9.799998,
+          "interior_witness_mm": 9.800003
+        },
+        "300": {
+          "lower_mm": 9.799998,
+          "interior_witness_mm": 9.800003
+        }
+      },
+      "shared_vertex_pairs_excluded": 96,
+      "limit": "The reported lower/witness interval applies to nonincident slot/rim STL facet pairs in the stated domain. Shared opening edges and face pairs incident to them are excluded; their zero distance is not a material wall. A boundary shortest pair can have no interior segment, so the nearby material-interior witness is used. This is not a global surface minimum or a strength/print guarantee.",
+      "bounded_minimum_mm": 9.800003,
+      "ray_sample_minimum_mm": null
+    }
+  },
+  "status": "measured in the stated finite and bounded domains"
+}
