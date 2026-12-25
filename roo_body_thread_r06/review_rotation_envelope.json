@@ -1,0 +1,83 @@
+{
+  "method": "STL triangle projection extrema combined with source assembly heights; rigid rotation about central Z preserves radius and height",
+  "mesh_projection_mm": {
+    "hub_min_material_radius": 24.498155,
+    "core_min_material_radius": 39.497024,
+    "fixed_shaft_max_radius_above_z30p801": 24.000001,
+    "fixed_nonshaft_max_z": 30.799999,
+    "foot_max_z": 28.6,
+    "assembled_tile_min_x": 67.999994
+  },
+  "modes": {
+    "slide": {
+      "rotor_z_mm": [
+        43.8,
+        74.8
+      ],
+      "ring_z_mm": [
+        70.0,
+        80.0
+      ],
+      "tile_z_mm": [
+        53.8,
+        69.8
+      ],
+      "shaft_to_hub_radial_gap_lower_mm": 0.498154,
+      "shaft_to_ring_radial_gap_lower_mm": 15.497024,
+      "shaft_to_tile_radial_gap_lower_mm": 43.999993,
+      "fixed_nonshaft_axial_gap_mm": 1e-06,
+      "foot_axial_gap_mm": 15.2,
+      "upper_post_or_cap_axial_gap_mm": 5.0,
+      "next_tier_axial_gap_mm": 183.8,
+      "roller_max_z_mm": null,
+      "roller_to_rotor_bottom_gap_mm": null,
+      "continuous_basis": "positive radial gap at all shared heights; otherwise positive axial gap or intentional boundary plane (fixed pad in slide, roller crown in roll); bounds invariant over all 360 degrees"
+    },
+    "roll": {
+      "rotor_z_mm": [
+        45.0,
+        76.0
+      ],
+      "ring_z_mm": [
+        71.2,
+        81.2
+      ],
+      "tile_z_mm": [
+        55.0,
+        71.0
+      ],
+      "shaft_to_hub_radial_gap_lower_mm": 0.498154,
+      "shaft_to_ring_radial_gap_lower_mm": 15.497024,
+      "shaft_to_tile_radial_gap_lower_mm": 43.999993,
+      "fixed_nonshaft_axial_gap_mm": 1.200001,
+      "foot_axial_gap_mm": 16.4,
+      "upper_post_or_cap_axial_gap_mm": 3.8,
+      "next_tier_axial_gap_mm": 183.8,
+      "roller_max_z_mm": 45.0,
+      "roller_to_rotor_bottom_gap_mm": 0.0,
+      "continuous_basis": "positive radial gap at all shared heights; otherwise positive axial gap or intentional boundary plane (fixed pad in slide, roller crown in roll); bounds invariant over all 360 degrees"
+    }
+  },
+  "standard_2": {
+    "level_count": 2,
+    "all_angles_deg": [
+      0,
+      360
+    ],
+    "each_level_full_turn": true,
+    "surroundings_checked": "fixed axis, post or cap, foot, adjacent shelf, roll-mode roller crown; slide and roll height modes",
+    "interlevel_min_axial_gap_mm": 183.8,
+    "basis": "translation of the same STL section by exactly 220 mm at each level; independent angle cannot alter z/r bounds"
+  },
+  "extended_3": {
+    "level_count": 3,
+    "all_angles_deg": [
+      0,
+      360
+    ],
+    "each_level_full_turn": true,
+    "surroundings_checked": "fixed axis, post or cap, foot, adjacent shelf, roll-mode roller crown; slide and roll height modes",
+    "interlevel_min_axial_gap_mm": 183.8,
+    "basis": "translation of the same STL section by exactly 220 mm at each level; independent angle cannot alter z/r bounds"
+  }
+}

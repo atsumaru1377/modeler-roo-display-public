@@ -1,0 +1,599 @@
+{
+  "status": "partial: T3 seat_cutout unverified; no pass record fabricated",
+  "walls": {
+    "02": {
+      "minimum_mm": 58.7,
+      "location_mm": [
+        15.4221,
+        37.2324,
+        2.8
+      ],
+      "direction": [
+        0.382683,
+        0.92388,
+        0
+      ],
+      "opposing_location_mm": [
+        37.8857,
+        91.4641,
+        2.8
+      ],
+      "sample_count": 3136,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.2,
+      "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+    },
+    "03": {
+      "minimum_mm": 14.55,
+      "location_mm": [
+        15.5426,
+        -18.9388,
+        30.8
+      ],
+      "direction": [
+        0.634393,
+        -0.77301,
+        0
+      ],
+      "opposing_location_mm": [
+        24.7731,
+        -30.1861,
+        30.8
+      ],
+      "sample_count": 1472,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.2,
+      "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+    },
+    "04": {
+      "minimum_mm": 3.2,
+      "location_mm": [
+        -9.8995,
+        -9.8995,
+        72.2
+      ],
+      "direction": [
+        -0.707107,
+        -0.707107,
+        0
+      ],
+      "opposing_location_mm": [
+        -12.1622,
+        -12.1622,
+        72.2
+      ],
+      "sample_count": 2176,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.2,
+      "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+    },
+    "06": {
+      "minimum_mm": 3.05,
+      "location_mm": [
+        -2.7313,
+        13.731,
+        155.0
+      ],
+      "direction": [
+        -0.19509,
+        0.980785,
+        0
+      ],
+      "opposing_location_mm": [
+        -3.3263,
+        16.7224,
+        155.0
+      ],
+      "sample_count": 2240,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.2,
+      "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+    },
+    "07": {
+      "minimum_mm": 32.95,
+      "location_mm": [
+        18.1,
+        0.0,
+        19.0
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0
+      ],
+      "opposing_location_mm": [
+        51.05,
+        0.0,
+        19.0
+      ],
+      "sample_count": 2304,
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.2,
+      "domain": "radial material interval between consecutive opposing STL triangles; axial step 0.2 mm; 64 azimuths"
+    },
+    "foot_cutout": {
+      "minimum_mm": 5.75802,
+      "location_mm": [
+        0.34337,
+        -106.23876,
+        6.38902
+      ],
+      "opposing_location_mm": [
+        0.39362,
+        -111.99657,
+        6.38902
+      ],
+      "direction": [
+        0.008727,
+        -0.999962,
+        0.0
+      ],
+      "sample_count": 40502,
+      "face_counts": [
+        4131,
+        720
+      ],
+      "method": "opposing_triangle_distance",
+      "precision_mm": 0.0001,
+      "domain": "04 foot keyhole wall r40..110, z1..7 versus disk rim r111.8..112.2; all six sectors; no shared edge"
+    }
+  },
+  "locked_motion": {
+    "04_to_06": {
+      "axial": {
+        "numeric_upper_bound_mm": 0.73,
+        "bound_basis": "four opposed STL crest points, shoulder nonpenetration, core nesting, interval rejection of every tilt direction at g=0.73"
+      },
+      "lateral_all_azimuths": {
+        "numeric_upper_bound_mm": 1.27,
+        "bound_basis": "male inscribed annular core versus female hole circumscribed radius at s=3; all offset directions"
+      },
+      "tilt_coupled": {
+        "numeric_upper_bound_deg": 1.901527,
+        "numeric_upper_bound_mm": 0.24,
+        "bound_basis": "shoulder annulus of radius R-2 at g<=0.73; mm value is lateral axis shift across male length"
+      },
+      "far_end": {
+        "numeric_upper_bound_mm": 8.58,
+        "bound_basis": "lateral shoulder bound + H tan(alpha), H=220 mm; per joint, sum joint contributions for multiple levels"
+      },
+      "axial_barrier_mm": 0.73,
+      "lateral_barrier_mm": 2.0,
+      "shoulder_overlap_radius_mm": 22.0,
+      "male_core_radius_mm": 17.185531,
+      "female_cavity_radius_mm": 18.35,
+      "d2_core_axis_offset_mm": 1.9004,
+      "phase_uncertainty_mm": 0.1315078,
+      "interval_boxes": 883,
+      "maximum_interval_depth": 11,
+      "minimum_rejection_margin_mm": 0.00110977,
+      "mesh_error_inputs": {
+        "male": {
+          "stl_sha256": "4de5f1c483caec4c78c38e8c8b59e6eaa026b68d6d72da582e34880f9c989f41",
+          "crest_points": [
+            {
+              "s_mm": 2.4,
+              "angle_deg": 0,
+              "STL_surface_point_mm": [
+                18.0,
+                0.0,
+                74.4
+              ]
+            },
+            {
+              "s_mm": 3.0,
+              "angle_deg": 90,
+              "STL_surface_point_mm": [
+                0.0,
+                18.0,
+                75.0
+              ]
+            },
+            {
+              "s_mm": 3.6,
+              "angle_deg": 180,
+              "STL_surface_point_mm": [
+                -18.0,
+                0.0,
+                75.6
+              ]
+            },
+            {
+              "s_mm": 1.8,
+              "angle_deg": 270,
+              "STL_surface_point_mm": [
+                -0.0,
+                -18.0,
+                73.8
+              ]
+            }
+          ]
+        },
+        "female": {
+          "stl_sha256": "ba80d30923c636a68638590a5dbaaa74e34075e343f214aa65e87a4f4cf83028",
+          "face_count": 11830,
+          "subtriangle_count": 461241,
+          "max_vertex_residual_mm": 0.0298332,
+          "max_subtriangle_z_span_mm": 0.0299989,
+          "max_subtriangle_angle_span_rad": 0.01227185,
+          "certified_positive_radial_error_mm": 0.0471765
+        }
+      },
+      "full_shoulder_contact": "ideal rigid planar full contact forces g=0 and tilt=0",
+      "one_sided_shoulder_contact": "allowed; annulus inequality used",
+      "free_unscrewing": "excluded; relative Z rotation can advance 2.4 mm per turn",
+      "connected_component": "only poses reachable continuously from seated, fixed-phase engagement"
+    },
+    "06_to_04": {
+      "axial": {
+        "numeric_upper_bound_mm": 0.73,
+        "bound_basis": "four opposed STL crest points, shoulder nonpenetration, core nesting, interval rejection of every tilt direction at g=0.73"
+      },
+      "lateral_all_azimuths": {
+        "numeric_upper_bound_mm": 1.27,
+        "bound_basis": "male inscribed annular core versus female hole circumscribed radius at s=3; all offset directions"
+      },
+      "tilt_coupled": {
+        "numeric_upper_bound_deg": 1.901527,
+        "numeric_upper_bound_mm": 0.24,
+        "bound_basis": "shoulder annulus of radius R-2 at g<=0.73; mm value is lateral axis shift across male length"
+      },
+      "far_end": {
+        "numeric_upper_bound_mm": 8.58,
+        "bound_basis": "lateral shoulder bound + H tan(alpha), H=220 mm; per joint, sum joint contributions for multiple levels"
+      },
+      "axial_barrier_mm": 0.73,
+      "lateral_barrier_mm": 2.0,
+      "shoulder_overlap_radius_mm": 22.0,
+      "male_core_radius_mm": 17.185531,
+      "female_cavity_radius_mm": 18.35,
+      "d2_core_axis_offset_mm": 1.9004,
+      "phase_uncertainty_mm": 0.1315078,
+      "interval_boxes": 883,
+      "maximum_interval_depth": 11,
+      "minimum_rejection_margin_mm": 0.00110977,
+      "mesh_error_inputs": {
+        "male": {
+          "stl_sha256": "ba80d30923c636a68638590a5dbaaa74e34075e343f214aa65e87a4f4cf83028",
+          "crest_points": [
+            {
+              "s_mm": 2.4,
+              "angle_deg": 0,
+              "STL_surface_point_mm": [
+                18.0,
+                0.0,
+                150.4
+              ]
+            },
+            {
+              "s_mm": 3.0,
+              "angle_deg": 90,
+              "STL_surface_point_mm": [
+                0.0,
+                18.0,
+                151.0
+              ]
+            },
+            {
+              "s_mm": 3.6,
+              "angle_deg": 180,
+              "STL_surface_point_mm": [
+                -18.0,
+                0.0,
+                151.6
+              ]
+            },
+            {
+              "s_mm": 1.8,
+              "angle_deg": 270,
+              "STL_surface_point_mm": [
+                -0.0,
+                -18.0,
+                149.8
+              ]
+            }
+          ]
+        },
+        "female": {
+          "stl_sha256": "4de5f1c483caec4c78c38e8c8b59e6eaa026b68d6d72da582e34880f9c989f41",
+          "face_count": 11830,
+          "subtriangle_count": 460996,
+          "max_vertex_residual_mm": 0.0298332,
+          "max_subtriangle_z_span_mm": 0.0299993,
+          "max_subtriangle_angle_span_rad": 0.01227185,
+          "certified_positive_radial_error_mm": 0.0471766
+        }
+      },
+      "full_shoulder_contact": "ideal rigid planar full contact forces g=0 and tilt=0",
+      "one_sided_shoulder_contact": "allowed; annulus inequality used",
+      "free_unscrewing": "excluded; relative Z rotation can advance 2.4 mm per turn",
+      "connected_component": "only poses reachable continuously from seated, fixed-phase engagement"
+    },
+    "04_to_07": {
+      "axial": {
+        "numeric_upper_bound_mm": 0.73,
+        "bound_basis": "four opposed STL crest points, shoulder nonpenetration, core nesting, interval rejection of every tilt direction at g=0.73"
+      },
+      "lateral_all_azimuths": {
+        "numeric_upper_bound_mm": 1.27,
+        "bound_basis": "male inscribed annular core versus female hole circumscribed radius at s=3; all offset directions"
+      },
+      "tilt_coupled": {
+        "numeric_upper_bound_deg": 1.901527,
+        "numeric_upper_bound_mm": 0.24,
+        "bound_basis": "shoulder annulus of radius R-2 at g<=0.73; mm value is lateral axis shift across male length"
+      },
+      "far_end": {
+        "numeric_upper_bound_mm": 8.58,
+        "bound_basis": "lateral shoulder bound + H tan(alpha), H=220 mm; per joint, sum joint contributions for multiple levels"
+      },
+      "axial_barrier_mm": 0.73,
+      "lateral_barrier_mm": 2.0,
+      "shoulder_overlap_radius_mm": 22.0,
+      "male_core_radius_mm": 17.185531,
+      "female_cavity_radius_mm": 18.35,
+      "d2_core_axis_offset_mm": 1.9004,
+      "phase_uncertainty_mm": 0.1315078,
+      "interval_boxes": 883,
+      "maximum_interval_depth": 11,
+      "minimum_rejection_margin_mm": 0.00110977,
+      "mesh_error_inputs": {
+        "male": {
+          "stl_sha256": "4de5f1c483caec4c78c38e8c8b59e6eaa026b68d6d72da582e34880f9c989f41",
+          "crest_points": [
+            {
+              "s_mm": 2.4,
+              "angle_deg": 0,
+              "STL_surface_point_mm": [
+                18.0,
+                0.0,
+                74.4
+              ]
+            },
+            {
+              "s_mm": 3.0,
+              "angle_deg": 90,
+              "STL_surface_point_mm": [
+                0.0,
+                18.0,
+                75.0
+              ]
+            },
+            {
+              "s_mm": 3.6,
+              "angle_deg": 180,
+              "STL_surface_point_mm": [
+                -18.0,
+                0.0,
+                75.6
+              ]
+            },
+            {
+              "s_mm": 1.8,
+              "angle_deg": 270,
+              "STL_surface_point_mm": [
+                -0.0,
+                -18.0,
+                73.8
+              ]
+            }
+          ]
+        },
+        "female": {
+          "stl_sha256": "0d1c71146c06273ac8e28076aee48e2c3436e80e7e2c2b7b062e043887256cb6",
+          "face_count": 11823,
+          "subtriangle_count": 461908,
+          "max_vertex_residual_mm": 0.0298338,
+          "max_subtriangle_z_span_mm": 0.029999,
+          "max_subtriangle_angle_span_rad": 0.01227185,
+          "certified_positive_radial_error_mm": 0.0471771
+        }
+      },
+      "full_shoulder_contact": "ideal rigid planar full contact forces g=0 and tilt=0",
+      "one_sided_shoulder_contact": "allowed; annulus inequality used",
+      "free_unscrewing": "excluded; relative Z rotation can advance 2.4 mm per turn",
+      "connected_component": "only poses reachable continuously from seated, fixed-phase engagement"
+    },
+    "03_to_02": {
+      "axial": {
+        "numeric_upper_bound_mm": 0.73,
+        "bound_basis": "four opposed STL crest points, shoulder nonpenetration, core nesting, interval rejection of every tilt direction at g=0.73"
+      },
+      "lateral_all_azimuths": {
+        "numeric_upper_bound_mm": 1.18,
+        "bound_basis": "male inscribed annular core versus female hole circumscribed radius at s=3; all offset directions"
+      },
+      "tilt_coupled": {
+        "numeric_upper_bound_deg": 0.431199,
+        "numeric_upper_bound_mm": 0.037,
+        "bound_basis": "shoulder annulus of radius R-2 at g<=0.73; mm value is lateral axis shift across male length"
+      },
+      "far_end": {
+        "numeric_upper_bound_mm": 2.84,
+        "bound_basis": "lateral shoulder bound + H tan(alpha), H=220 mm; per joint, sum joint contributions for multiple levels"
+      },
+      "axial_barrier_mm": 0.73,
+      "lateral_barrier_mm": 2.0,
+      "shoulder_overlap_radius_mm": 97.0,
+      "male_core_radius_mm": 39.19389,
+      "female_cavity_radius_mm": 40.35,
+      "d2_core_axis_offset_mm": 1.977422,
+      "phase_uncertainty_mm": 0.049452,
+      "interval_boxes": 15,
+      "maximum_interval_depth": 3,
+      "minimum_rejection_margin_mm": 0.06154802,
+      "mesh_error_inputs": {
+        "male": {
+          "stl_sha256": "98dc2e0a6043ea6f16df5bd2f9bc52471e835cde7a36aecc7d9e47530396ed34",
+          "crest_points": [
+            {
+              "s_mm": 2.4,
+              "angle_deg": 0,
+              "STL_surface_point_mm": [
+                40.0,
+                0.0,
+                28.6
+              ]
+            },
+            {
+              "s_mm": 3.0,
+              "angle_deg": 90,
+              "STL_surface_point_mm": [
+                0.0,
+                40.0,
+                29.2
+              ]
+            },
+            {
+              "s_mm": 3.6,
+              "angle_deg": 180,
+              "STL_surface_point_mm": [
+                -40.0,
+                0.0,
+                29.8
+              ]
+            },
+            {
+              "s_mm": 1.8,
+              "angle_deg": 270,
+              "STL_surface_point_mm": [
+                -0.0,
+                -40.0,
+                28.0
+              ]
+            }
+          ]
+        },
+        "female": {
+          "stl_sha256": "e27c20dde692152c77e1ba72a68b90c622fcf48de6a233b0c709d7fd7bc9693b",
+          "face_count": 7605,
+          "subtriangle_count": 532391,
+          "max_vertex_residual_mm": 0.0293555,
+          "max_subtriangle_z_span_mm": 0.0299971,
+          "max_subtriangle_angle_span_rad": 0.01227185,
+          "certified_positive_radial_error_mm": 0.0466978
+        }
+      },
+      "full_shoulder_contact": "ideal rigid planar full contact forces g=0 and tilt=0",
+      "one_sided_shoulder_contact": "allowed; annulus inequality used",
+      "free_unscrewing": "excluded; relative Z rotation can advance 2.4 mm per turn",
+      "connected_component": "only poses reachable continuously from seated, fixed-phase engagement"
+    }
+  },
+  "non_thread_paths": {
+    "foot": {
+      "continuous_basis": "42 complete STL triangle-prism straight segments, zero interior crossings; neighbor legs checked",
+      "sampled_max_overlap_mm3": 0.0
+    },
+    "seat": {
+      "continuous_basis": "6 complete STL triangle-prism vertical segments, zero interior crossings; neighbor seats checked",
+      "sampled_max_overlap_mm3": 0.0
+    },
+    "rotor_guide": {
+      "continuous_basis": "z disjoint except boundary plane outside shaft; bore excludes shaft at all insertion heights",
+      "sampled_max_overlap_mm3": 0.0
+    },
+    "retainer": {
+      "continuous_basis": "T80 profile has continuous helical radial gap by source formula; ring co-rotates with rotor, 0.2-mm seat retention gap is invariant under their common Z rotation",
+      "sampled_max_overlap_mm3": 0.0
+    }
+  },
+  "rotation": {
+    "standard_2": {
+      "level_count": 2,
+      "all_angles_deg": [
+        0,
+        360
+      ],
+      "each_level_full_turn": true,
+      "surroundings_checked": "fixed axis, post or cap, foot, adjacent shelf, roll-mode roller crown; slide and roll height modes",
+      "interlevel_min_axial_gap_mm": 183.8,
+      "basis": "translation of the same STL section by exactly 220 mm at each level; independent angle cannot alter z/r bounds"
+    },
+    "extended_3": {
+      "level_count": 3,
+      "all_angles_deg": [
+        0,
+        360
+      ],
+      "each_level_full_turn": true,
+      "surroundings_checked": "fixed axis, post or cap, foot, adjacent shelf, roll-mode roller crown; slide and roll height modes",
+      "interlevel_min_axial_gap_mm": 183.8,
+      "basis": "translation of the same STL section by exactly 220 mm at each level; independent angle cannot alter z/r bounds"
+    }
+  },
+  "compatibility": {
+    "T36_r01_female_with_r06_male": {
+      "evidence": {
+        "r06_fixed_male_to_r01_t36_female": {
+          "seated_0p01_overlap_triangles": 2235,
+          "motion_24_max_overlap_triangles": 2145
+        },
+        "r06_mast_male_to_r01_t36_female": {
+          "seated_0p01_overlap_triangles": 2157,
+          "motion_24_max_overlap_triangles": 2142
+        }
+      },
+      "result": "interference beyond the through receiver; no bottoming claim"
+    },
+    "T36_r06_female_with_r01_male": {
+      "evidence": {
+        "r01_t36_male_to_r06_fixed_female": {
+          "seated_0p01_overlap_triangles": 0,
+          "motion_24_max_overlap_triangles": 0
+        },
+        "r01_t36_male_to_r06_mast_female": {
+          "seated_0p01_overlap_triangles": 0,
+          "motion_24_max_overlap_triangles": 0
+        },
+        "r01_t36_male_to_r06_lid_female": {
+          "seated_0p01_overlap_triangles": 0,
+          "motion_24_max_overlap_triangles": 0
+        }
+      },
+      "result": "24 CAD poses clear; printed retention unverified"
+    },
+    "T80_r01_female_with_r06_male": {
+      "evidence": {
+        "seated_0p01_overlap_triangles": 0,
+        "motion_24_max_overlap_triangles": 0
+      },
+      "result": "24 CAD poses clear; printed retention unverified"
+    },
+    "T80_r06_female_with_r01_male": {
+      "evidence": {
+        "seated_0p01_overlap_triangles": 0,
+        "motion_24_max_overlap_triangles": 0
+      },
+      "result": "24 CAD poses clear; printed retention unverified"
+    },
+    "r05": {
+      "evidence": {
+        "r06_t36_male_to_r05_female": {
+          "seated_0p01_overlap_triangles": 3299
+        },
+        "r05_t36_male_to_r06_female": {
+          "seated_0p01_overlap_triangles": 3012
+        },
+        "r06_t80_male_to_r05_female": {
+          "seated_0p01_overlap_triangles": 2818
+        },
+        "r05_t80_male_to_r06_female": {
+          "seated_0p01_overlap_triangles": 4252
+        }
+      },
+      "result": "both directions of T36 and T80 intersect"
+    }
+  },
+  "missing": [
+    "walls.seat_cutout"
+  ],
+  "records": [
+    "review_walls_partial.json",
+    "review_interval_partial.json",
+    "review_nonthread_partial.json",
+    "review_rotation_envelope.json",
+    "review_locked_bounds_r06.json",
+    "review_pairs_partial.json"
+  ]
+}

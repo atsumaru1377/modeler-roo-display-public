@@ -1,0 +1,2097 @@
+{
+  "method": "all translating STL surface triangles swept to convex prisms; static STL triangles by AABB and separating axes; strict interior versus boundary contact",
+  "precision_mm": 1e-07,
+  "foot_all_sockets": {
+    "30": [
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          17.0
+        ],
+        "aabb_candidate_pairs": 5996,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          9.9
+        ],
+        "aabb_candidate_pairs": 8488,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          2.598076,
+          1.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 1544,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          4.330127,
+          2.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 5728,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          4.330127,
+          2.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 8042,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          2.598076,
+          1.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 8706,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          2.1
+        ],
+        "aabb_candidate_pairs": 46361,
+        "interior_crossings": 0,
+        "boundary_contacts": 7996,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    ],
+    "90": [
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          17.0
+        ],
+        "aabb_candidate_pairs": 9147,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          9.9
+        ],
+        "aabb_candidate_pairs": 12258,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          3.0,
+          0.0
+        ],
+        "aabb_candidate_pairs": 684,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          5.0,
+          0.0
+        ],
+        "aabb_candidate_pairs": 1396,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          5.0,
+          0.0
+        ],
+        "aabb_candidate_pairs": 2848,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          3.0,
+          0.0
+        ],
+        "aabb_candidate_pairs": 4236,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          2.1
+        ],
+        "aabb_candidate_pairs": 36045,
+        "interior_crossings": 0,
+        "boundary_contacts": 8136,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    ],
+    "150": [
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          17.0
+        ],
+        "aabb_candidate_pairs": 8235,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          9.9
+        ],
+        "aabb_candidate_pairs": 12675,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -2.598076,
+          1.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 4174,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -4.330127,
+          2.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 9504,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -4.330127,
+          2.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 10840,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -2.598076,
+          1.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 8024,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          2.1
+        ],
+        "aabb_candidate_pairs": 50548,
+        "interior_crossings": 0,
+        "boundary_contacts": 8346,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    ],
+    "210": [
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          17.0
+        ],
+        "aabb_candidate_pairs": 4346,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          9.9
+        ],
+        "aabb_candidate_pairs": 4633,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -2.598076,
+          -1.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 1918,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -4.330127,
+          -2.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 7546,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -4.330127,
+          -2.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 11274,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -2.598076,
+          -1.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 10072,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          2.1
+        ],
+        "aabb_candidate_pairs": 46782,
+        "interior_crossings": 0,
+        "boundary_contacts": 8273,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    ],
+    "270": [
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          17.0
+        ],
+        "aabb_candidate_pairs": 4902,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          9.9
+        ],
+        "aabb_candidate_pairs": 5839,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -0.0,
+          -3.0,
+          0.0
+        ],
+        "aabb_candidate_pairs": 0,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -0.0,
+          -5.0,
+          0.0
+        ],
+        "aabb_candidate_pairs": 0,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -0.0,
+          -5.0,
+          0.0
+        ],
+        "aabb_candidate_pairs": 0,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          -0.0,
+          -3.0,
+          0.0
+        ],
+        "aabb_candidate_pairs": 248,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          2.1
+        ],
+        "aabb_candidate_pairs": 39640,
+        "interior_crossings": 0,
+        "boundary_contacts": 9019,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    ],
+    "330": [
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          17.0
+        ],
+        "aabb_candidate_pairs": 12993,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          9.9
+        ],
+        "aabb_candidate_pairs": 16919,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          2.598076,
+          -1.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 7206,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          4.330127,
+          -2.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 13850,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          4.330127,
+          -2.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 14716,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          2.598076,
+          -1.5,
+          0.0
+        ],
+        "aabb_candidate_pairs": 12852,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      {
+        "moving_triangles": 2124,
+        "static_triangles": 64594,
+        "translation_mm": [
+          0.0,
+          0.0,
+          2.1
+        ],
+        "aabb_candidate_pairs": 55434,
+        "interior_crossings": 0,
+        "boundary_contacts": 9594,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    ]
+  },
+  "foot_neighbors": {
+    "30": {
+      "330": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            2.598076,
+            1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            4.330127,
+            2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            4.330127,
+            2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            2.598076,
+            1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ],
+      "90": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            2.598076,
+            1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            4.330127,
+            2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            4.330127,
+            2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            2.598076,
+            1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ]
+    },
+    "90": {
+      "30": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            3.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            5.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            5.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            3.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ],
+      "150": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            3.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            5.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            5.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            3.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ]
+    },
+    "150": {
+      "90": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -2.598076,
+            1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -4.330127,
+            2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -4.330127,
+            2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -2.598076,
+            1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ],
+      "210": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -2.598076,
+            1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -4.330127,
+            2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -4.330127,
+            2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -2.598076,
+            1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ]
+    },
+    "210": {
+      "150": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -2.598076,
+            -1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -4.330127,
+            -2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -4.330127,
+            -2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -2.598076,
+            -1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ],
+      "270": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -2.598076,
+            -1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -4.330127,
+            -2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -4.330127,
+            -2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -2.598076,
+            -1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ]
+    },
+    "270": {
+      "210": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -0.0,
+            -3.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -0.0,
+            -5.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -0.0,
+            -5.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -0.0,
+            -3.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ],
+      "330": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -0.0,
+            -3.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -0.0,
+            -5.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -0.0,
+            -5.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            -0.0,
+            -3.0,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ]
+    },
+    "330": {
+      "270": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            2.598076,
+            -1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            4.330127,
+            -2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            4.330127,
+            -2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            2.598076,
+            -1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ],
+      "30": [
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            17.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            9.9
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            2.598076,
+            -1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            4.330127,
+            -2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            4.330127,
+            -2.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            2.598076,
+            -1.5,
+            0.0
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        },
+        {
+          "moving_triangles": 2124,
+          "static_triangles": 2124,
+          "translation_mm": [
+            0.0,
+            0.0,
+            2.1
+          ],
+          "aabb_candidate_pairs": 0,
+          "interior_crossings": 0,
+          "boundary_contacts": 0,
+          "first_interior_pair": null,
+          "minimum_positive_slack_mm": null
+        }
+      ]
+    }
+  },
+  "seat_all_slots": {
+    "0": {
+      "moving_triangles": 92,
+      "static_triangles": 12674,
+      "translation_mm": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "aabb_candidate_pairs": 1700,
+      "interior_crossings": 0,
+      "boundary_contacts": 313,
+      "first_interior_pair": null,
+      "minimum_positive_slack_mm": null
+    },
+    "60": {
+      "moving_triangles": 92,
+      "static_triangles": 12674,
+      "translation_mm": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "aabb_candidate_pairs": 1827,
+      "interior_crossings": 0,
+      "boundary_contacts": 318,
+      "first_interior_pair": null,
+      "minimum_positive_slack_mm": null
+    },
+    "120": {
+      "moving_triangles": 92,
+      "static_triangles": 12674,
+      "translation_mm": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "aabb_candidate_pairs": 2050,
+      "interior_crossings": 0,
+      "boundary_contacts": 311,
+      "first_interior_pair": null,
+      "minimum_positive_slack_mm": null
+    },
+    "180": {
+      "moving_triangles": 92,
+      "static_triangles": 12674,
+      "translation_mm": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "aabb_candidate_pairs": 1712,
+      "interior_crossings": 0,
+      "boundary_contacts": 320,
+      "first_interior_pair": null,
+      "minimum_positive_slack_mm": null
+    },
+    "240": {
+      "moving_triangles": 92,
+      "static_triangles": 12674,
+      "translation_mm": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "aabb_candidate_pairs": 1607,
+      "interior_crossings": 0,
+      "boundary_contacts": 310,
+      "first_interior_pair": null,
+      "minimum_positive_slack_mm": null
+    },
+    "300": {
+      "moving_triangles": 92,
+      "static_triangles": 12674,
+      "translation_mm": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "aabb_candidate_pairs": 1953,
+      "interior_crossings": 0,
+      "boundary_contacts": 314,
+      "first_interior_pair": null,
+      "minimum_positive_slack_mm": null
+    }
+  },
+  "seat_neighbors": {
+    "0": {
+      "300": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 104,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      "60": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 73,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    },
+    "60": {
+      "0": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 73,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      "120": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 0,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    },
+    "120": {
+      "60": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 0,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      "180": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 104,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    },
+    "180": {
+      "120": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 104,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      "240": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 73,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    },
+    "240": {
+      "180": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 73,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      "300": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 0,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    },
+    "300": {
+      "240": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 0,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      },
+      "0": {
+        "moving_triangles": 92,
+        "static_triangles": 92,
+        "translation_mm": [
+          0.0,
+          0.0,
+          -18.0
+        ],
+        "aabb_candidate_pairs": 104,
+        "interior_crossings": 0,
+        "boundary_contacts": 0,
+        "first_interior_pair": null,
+        "minimum_positive_slack_mm": null
+      }
+    }
+  },
+  "rotor_guide": {
+    "method": "radial-height enclosure from build.py and STL bounds",
+    "rotor_min_z_mm": 43.8,
+    "fixed_nonaxial_max_z_mm": 43.8,
+    "rotor_bore_min_radius_mm": 24.5,
+    "shaft_max_radius_mm": 24.0,
+    "radial_clearance_mm": 0.5,
+    "continuous_basis": "z disjoint except boundary plane outside shaft; bore excludes shaft at all insertion heights"
+  }
+}
